@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+/*FONTS*/
+:root{--main:__MAIN__;--tint:__TINT__;--r:__RADIUS__;--w:__WEIGHT__;--read:__READ__;--ink:#1B1F3B;--gold:#F5B700}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#fff}
+body.dark{background:var(--main)}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;padding:36px 52px 30px;transform-origin:0 0;display:flex;flex-direction:column;gap:18px;color:var(--ink);font-family:'Bricolage Grotesque',Arial,sans-serif}
+.dark #stage{color:#fff}
+#top{display:flex;justify-content:space-between;font-size:26px;font-weight:600;min-height:32px}
+#main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:24px}
+h1,p{margin:0}
+h1{font-weight:var(--w);line-height:1.02;letter-spacing:-.02em}
+.huge{font-size:150px;line-height:.95}.big{font-size:92px}.mid{font-size:64px}.small{font-size:46px}
+.lead{font-size:36px;line-height:1.35;max-width:1040px}.note{font-size:28px;line-height:1.4;max-width:1040px}
+.read{font-family:var(--read);font-size:27px;line-height:1.38}.close{font-family:var(--read);font-size:32px;line-height:1.45}
+.q{font-size:45px;line-height:1.22;font-weight:600;letter-spacing:0}.q.verse{font-family:var(--read)}
+.a{padding:18px 24px;border-radius:var(--r);background:var(--tint);font-family:var(--read);font-size:27px;line-height:1.4}.a.ref{font-size:44px}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:24px;text-align:center;font-size:40px;font-weight:var(--w)}
+.sides div{padding:18px;border:3px solid var(--ink);border-radius:var(--r)}.sides .yes{background:var(--gold)}.sides .no{border-style:dashed}
+.bars{display:flex;gap:48px;align-items:flex-end;height:370px;text-align:center;font-size:28px;font-weight:600}.bars>div{flex:1}
+.bars b{display:block;font-size:46px;line-height:1.1}.bars i{display:block;margin:8px 0;border:3px solid var(--ink);border-radius:var(--r);background:var(--gold)}
+.row{display:flex;gap:12px;align-items:center;font-size:24px}.grow{flex:1}
+button{min-height:60px;padding:0 22px;border:3px solid var(--ink);border-radius:var(--r);background:#fff;color:var(--ink);font:var(--w) 24px 'Bricolage Grotesque',Arial,sans-serif;cursor:pointer}
+button.on,button.gold{background:var(--gold)}button.tint{background:var(--tint)}
+button:focus-visible{outline:4px solid #57B8F7;outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="top"><span id="label"></span><span id="count"></span></div>
+<div id="main" aria-live="polite"></div>
+<div class="row" id="points"></div>
+<div class="row"><button id="back">Back</button><button id="undo">Undo points</button><button id="clear">Clear scores</button><span class="grow"></span><button id="full">Full screen</button><button id="show" class="tint">Show answer</button><button id="next" class="gold">Next</button></div>
+</div>
+<script>
+const D = __DATA__;
+const ROUNDS = [
+  ['Round 1: Find and Quote', 'Find the verse. Quote the reference.', [5, 2, 10], '5 points for finding the phrase first. 2 more for the correct reference. 10 bonus points for the first team to find all five.'],
+  ['Round 2: Comprehension', 'Discuss, then one person answers.', [10, 5, 3], '10 points for a correct answer from the Bible. 5 for a partly correct answer. 3 bonus points for good Bible reasoning.'],
+  ['Round 3: Binary Jump', 'Jump left for false, right for true.', [5], '5 points for every team that jumps to the correct side.']
+];
+const STEPS = [{ k: 'title' }, { k: 'psalm' }];
+[D.r1, D.r2, D.r3].forEach((list, r) => {
+  STEPS.push({ k: 'intro', r });
+  list.forEach((it, i) => STEPS.push({ k: 'item', r, n: i + 1, of: list.length, ...it }));
+});
+STEPS.push({ k: 'scores' }, { k: 'close' });
+
+const fresh = () => ({ i: 0, shown: false, pts: 5, scores: Array(D.teams).fill(0), log: [] });
+let s = fresh();
+try {
+  const saved = JSON.parse(localStorage.getItem(D.key));
+  if (saved && saved.scores.length === D.teams && STEPS[saved.i]) s = saved;
+} catch (e) {}
+
+const $ = (id) => document.getElementById(id);
+function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+function go(d) {
+  const i = Math.min(Math.max(s.i + d, 0), STEPS.length - 1);
+  if (i === s.i) return;
+  s.i = i; s.shown = false;
+  if (STEPS[i].k === 'item') s.pts = ROUNDS[STEPS[i].r][2][0];
+  draw();
+}
+function advance() { if (STEPS[s.i].k === 'item' && !s.shown) { s.shown = true; draw(); } else go(1); }
+
+function draw() {
+  const t = STEPS[s.i], item = t.k === 'item', R = ROUNDS[t.r || 0], m = $('main');
+  document.body.className = ['title', 'intro', 'close'].includes(t.k) ? 'dark' : '';
+  $('label').textContent = item ? R[0] : D.name + ' Game Sunday, ' + D.date;
+  $('count').textContent = item ? t.n + ' of ' + t.of : '';
+  m.replaceChildren();
+  if (t.k === 'title') m.append(el('h1', 'huge', D.passage), el('p', 'lead', 'Make ' + (D.teams === 2 ? 'two' : D.teams) + ' teams. Open your Bibles. Every verse quoted in this game is from the ' + (D.translation === 'KJV' ? 'King James Version' : D.translation) + '.'));
+  if (t.k === 'psalm') {
+    m.style.gap = '14px';
+    m.append(el('h1', 'small', 'Read together: Psalm 19:7–11'));
+    D.psalm.forEach((v, i) => { const p = el('p', 'read'); p.append(el('strong', '', i + 7 + ' '), v); m.append(p); });
+  } else m.style.gap = '';
+  if (t.k === 'intro') m.append(el('h1', 'big', R[0]), el('p', 'lead', R[1]), el('p', 'note', R[3]));
+  if (item) {
+    m.append(el('h1', t.r === 0 ? 'q verse' : 'q', t.q));
+    if (t.r === 2) {
+      const box = el('div', 'sides'), mark = (v) => !s.shown ? '' : t.t === v ? 'yes' : 'no';
+      box.append(el('div', mark(false), 'Left: False'), el('div', mark(true), 'Right: True'));
+      m.append(box);
+    }
+    if (s.shown) m.append(el('div', t.r === 0 ? 'a ref' : 'a', t.a));
+  }
+  if (t.k === 'scores') {
+    const max = Math.max(...s.scores), lead = s.scores.map((x, i) => x === max ? i + 1 : 0).filter(Boolean);
+    m.append(el('h1', 'mid', !max ? 'No points yet' : lead.length > 1 ? 'It’s a draw: Teams ' + lead.join(' and ') : 'Team ' + lead[0] + ' wins'));
+    const bars = el('div', 'bars');
+    s.scores.forEach((x, i) => { const d = el('div'), b = el('i'); b.style.height = 16 + (max ? Math.round(x / max * 220) : 0) + 'px'; d.append(el('b', '', x), b, 'Team ' + (i + 1)); bars.append(d); });
+    m.append(bars);
+  }
+  if (t.k === 'close') m.append(el('h1', 'mid', 'Before we go'), el('p', 'close', D.closing));
+
+  const p = $('points'); p.replaceChildren(); p.hidden = !item;
+  if (item) {
+    R[2].forEach((n) => { const b = el('button', n === s.pts ? 'on' : '', '+' + n); b.setAttribute('aria-pressed', n === s.pts); b.onclick = () => { s.pts = n; draw(); }; p.append(b); });
+    p.append(el('span', '', 'to'));
+    s.scores.forEach((x, i) => { const b = el('button', 'grow', 'Team ' + (i + 1) + ': ' + x); b.onclick = () => { s.scores[i] += s.pts; s.log.push([i, s.pts]); draw(); }; p.append(b); });
+  }
+  $('back').hidden = s.i === 0;
+  $('undo').hidden = !item; $('undo').disabled = !s.log.length;
+  $('clear').hidden = !(t.k === 'title' && s.log.length);
+  $('full').hidden = t.k !== 'title' || !document.documentElement.requestFullscreen;
+  $('show').hidden = !item || s.shown;
+  $('next').hidden = s.i === STEPS.length - 1;
+  try { localStorage.setItem(D.key, JSON.stringify(s)); } catch (e) {}
+}
+$('back').onclick = () => go(-1);
+$('next').onclick = () => go(1);
+$('show').onclick = () => { s.shown = true; draw(); };
+$('undo').onclick = () => { const l = s.log.pop(); if (l) s.scores[l[0]] -= l[1]; draw(); };
+$('clear').onclick = () => { s = fresh(); draw(); };
+$('full').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+addEventListener('keydown', (e) => {
+  if (['ArrowRight', 'PageDown'].includes(e.key)) { e.preventDefault(); advance(); }
+  if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
+});
+function fit() { const k = Math.min(innerWidth / 1280, innerHeight / 720); $('stage').style.transform = 'scale(' + k + ') translate(-50%,-50%)'; }
+addEventListener('resize', fit); fit(); draw();
+</script>
+</body>
+</html>

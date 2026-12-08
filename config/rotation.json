@@ -229,22 +229,25 @@
       "date": "2026-12-13",
       "week": "2nd",
       "activity": "GAME",
-      "teens": { "passage": "Matthew 10", "extra": "Psalms 19:7-11" },
-      "preteens": { "passage": "Matthew 17", "extra": "Psalms 19:7-11" }
+      "prepared": "content/prepared/2026-12-13",
+      "teens": { "passage": "1 John 2", "extra": "Psalms 19:7-11" },
+      "preteens": { "passage": "1 John 2", "extra": "Psalms 19:7-11" }
     },
     {
       "date": "2026-12-20",
       "week": "3rd",
-      "activity": "QUIZ",
-      "teens": { "passage": "Matthew 11", "extra": "Psalms 19:7-11" },
-      "preteens": { "passage": "Matthew 18", "extra": "Psalms 19:7-11" }
+      "activity": "GAME",
+      "prepared": "content/prepared/2026-12-20",
+      "teens": { "passage": "1 John 3", "extra": "Psalms 19:7-11" },
+      "preteens": { "passage": "1 John 3", "extra": "Psalms 19:7-11" }
     },
     {
       "date": "2026-12-27",
       "week": "4th",
-      "activity": "PRESENTATION",
-      "teens": { "passage": "Matthew 12", "extra": "Psalms 19:7-11" },
-      "preteens": { "passage": "Matthew 19", "extra": "Psalms 19:7-11" }
+      "activity": "GAME",
+      "prepared": "content/prepared/2026-12-27",
+      "teens": { "passage": "1 John 4-5", "extra": "Psalms 19:7-11" },
+      "preteens": { "passage": "1 John 4-5", "extra": "Psalms 19:7-11" }
     }
   ]
 }
