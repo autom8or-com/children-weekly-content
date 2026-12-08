@@ -27,7 +27,7 @@ Output (stdout, JSON)
 File type values
 ----------------
   GAME_SHEET | QUIZ_VARIANT_A | QUIZ_VARIANT_B | QUIZ_VARIANT_C |
-  QUIZ_ANSWER_KEYS | PRESENTATION_GUIDELINE | PRESENTATION_GROUPS
+  QUIZ_ANSWER_KEYS | PRESENTATION_GUIDELINE | PRESENTATION_GROUPS | GAME_SLIDES
 
 NocoDB table columns expected
 -----------------------------
@@ -43,6 +43,7 @@ NocoDB table columns expected
 
 import argparse
 import json
+import mimetypes
 import os
 import sys
 from datetime import datetime, timezone
@@ -75,7 +76,7 @@ def upload_file(base_url: str, api_token: str, file_path: Path) -> str:
         resp = requests.post(
             url,
             headers={"xc-token": api_token},
-            files={"file": (file_path.name, fh, "application/vnd.openxmlformats-officedocument.wordprocessingml.document")},
+            files={"file": (file_path.name, fh, mimetypes.guess_type(file_path.name)[0] or "application/octet-stream")},
             params={"path": f"tod/{datetime.now(timezone.utc).strftime('%Y/%m')}"},
             timeout=60,
         )
@@ -125,7 +126,7 @@ def main():
     parser.add_argument("--file-type",   required=True,
                         choices=["GAME_SHEET", "QUIZ_VARIANT_A", "QUIZ_VARIANT_B",
                                  "QUIZ_VARIANT_C", "QUIZ_ANSWER_KEYS",
-                                 "PRESENTATION_GUIDELINE", "PRESENTATION_GROUPS"])
+                                 "PRESENTATION_GUIDELINE", "PRESENTATION_GROUPS", "GAME_SLIDES"])
     parser.add_argument("--settings",    default="config/settings.json")
     args = parser.parse_args()
 

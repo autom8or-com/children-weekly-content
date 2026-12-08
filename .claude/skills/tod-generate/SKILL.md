@@ -65,6 +65,27 @@ Read `config/rotation.json`. Find the entry where `"date"` matches the target Su
 
 Stop here. Do not proceed.
 
+**If the entry has a `prepared` field** → the content is already written and approved. Do not
+generate, rewrite or improve anything, do not build Word documents and do not send a separate
+Telegram message. Run this one command from the repo root, with `.env` sourced as in Step 0:
+
+```bash
+pip3 install -q requests 2>/dev/null || pip3 install -q --break-system-packages requests
+python3 .claude/skills/tod-generate/scripts/deliver_prepared.py [DATE]
+```
+
+It checks the KJV phrases, builds one interactive HTML game per cohort, archives them in NocoDB
+and posts the files to the Telegram topic. Then report its output and go straight to Step 7,
+adding only the two new `.html` files:
+- `SENT` → done. Mention any NocoDB `WARNING`.
+- `NOT SENT` → nothing was posted. Report the reason. Do not edit the content to get past a check.
+- `UNCERTAIN` → do not run it again. Ask Odun to check the Telegram topic.
+
+Never run it twice for the same Sunday unless it printed `NOT SENT`. To test first, add
+`--dry-run`, or `--test-chat <private chat id>`.
+
+**Otherwise** continue as below.
+
 Extract: `activity`, `teens.passage`, `teens.extra`, `preteens.passage`, `preteens.extra`
 
 **If activity is SKIPPED or MESSAGE**, send a Telegram reading reminder then stop.
