@@ -75,7 +75,7 @@ def check(spec, entry, cohort):
 def archive(path, cohort, entry):
     cmd = [sys.executable, str(HERE / "nocodb_upload.py"), "--file", str(path), "--sunday-date", entry["date"],
            "--cohort", COHORTS[cohort][0], "--activity", "GAME", "--passage", entry[cohort]["passage"],
-           "--file-type", "GAME_SLIDES"]
+           "--file-type", "GAME_SHEET"]
     try:
         run = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
         if run.returncode == 0:
