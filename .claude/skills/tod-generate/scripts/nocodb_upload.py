@@ -27,7 +27,8 @@ Output (stdout, JSON)
 File type values
 ----------------
   GAME_SHEET | QUIZ_VARIANT_A | QUIZ_VARIANT_B | QUIZ_VARIANT_C |
-  QUIZ_ANSWER_KEYS | PRESENTATION_GUIDELINE | PRESENTATION_GROUPS | GAME_SLIDES
+  QUIZ_ANSWER_KEYS | PRESENTATION_GUIDELINE | PRESENTATION_GROUPS
+  (must match the file_type options in NocoDB; GAME_SHEET covers the HTML games too)
 
 NocoDB table columns expected
 -----------------------------
@@ -126,7 +127,7 @@ def main():
     parser.add_argument("--file-type",   required=True,
                         choices=["GAME_SHEET", "QUIZ_VARIANT_A", "QUIZ_VARIANT_B",
                                  "QUIZ_VARIANT_C", "QUIZ_ANSWER_KEYS",
-                                 "PRESENTATION_GUIDELINE", "PRESENTATION_GROUPS", "GAME_SLIDES"])
+                                 "PRESENTATION_GUIDELINE", "PRESENTATION_GROUPS"])
     parser.add_argument("--settings",    default="config/settings.json")
     args = parser.parse_args()
 
