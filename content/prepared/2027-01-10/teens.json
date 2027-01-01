@@ -1,0 +1,40 @@
+{
+  "title": "GAME SUNDAY",
+  "passage": "2 John & 3 John",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-01-10",
+  "cohort": "TEENS",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "teams": 2,
+  "principle": "Truth and love go together. God’s children walk in the truth, refuse false teaching, support those who serve God, and follow what is good.",
+  "sections": [
+    {"title": "Walking in truth and love", "verses": "2 John 1-6"},
+    {"title": "Watch out for deceivers", "verses": "2 John 7-11"},
+    {"title": "Gaius walks in the truth", "verses": "3 John 1-4"},
+    {"title": "Helping those who serve God", "verses": "3 John 5-8"},
+    {"title": "Diotrephes and Demetrius", "verses": "3 John 9-14"}
+  ],
+  "round1": [
+    {"section": "1", "phrase": "this is love, that we walk after his commandments", "reference": "2 John 1:6"},
+    {"section": "2", "phrase": "He that abideth in the doctrine of Christ, he hath both the Father and the Son", "reference": "2 John 1:9"},
+    {"section": "3", "phrase": "I have no greater joy than to hear that my children walk in truth", "reference": "3 John 1:4"},
+    {"section": "4", "phrase": "that we might be fellowhelpers to the truth", "reference": "3 John 1:8"},
+    {"section": "5", "phrase": "He that doeth good is of God", "reference": "3 John 1:11"}
+  ],
+  "round2": [
+    {"section": "1", "question": "In 2 John, John says love is not a new commandment. How does he describe love in verse 6?", "answer": "Love is walking after God’s commandments (2 John 6). Love is not only a feeling. It shows in how we obey God and treat one another, as we have heard from the beginning (verse 5)."},
+    {"section": "2", "question": "Who are the deceivers in verse 7, and what does John tell the church to do about them?", "answer": "They do not confess that Jesus Christ has come in the flesh (verse 7). The church must not receive such a teacher into the house or bid him God speed, because that makes you a partaker of his evil deeds (verses 10-11)."},
+    {"section": "3", "question": "John prays that Gaius will prosper and be in health. What is the measure he uses in verse 2?", "answer": "“Even as thy soul prospereth.” John wants Gaius’s outward life to match how well his soul is doing. The health of our walk with God matters most."},
+    {"section": "4", "question": "Why should believers help travelling preachers, according to verses 7 and 8?", "answer": "They went out for the sake of His name and took nothing from the Gentiles (verse 7). When we receive and support them, we become fellowhelpers to the truth (verse 8). Helping God’s workers is taking part in God’s work."},
+    {"section": "5", "question": "What was wrong with Diotrephes, and what lesson does John draw from him and Demetrius?", "answer": "Diotrephes loved to have the preeminence, spoke against John with malicious words and threw brethren out of the church (verses 9-10). Demetrius had a good report from all (verse 12). So follow what is good, not what is evil (verse 11)."}
+  ],
+  "round3": [
+    {"section": "1", "statement": "John says loving one another is a new commandment he is writing for the first time.", "answer": "FALSE", "explanation": "Verse 5: it is “not as though I wrote a new commandment”, but the one “we had from the beginning”."},
+    {"section": "2", "statement": "Whoever does not abide in the doctrine of Christ does not have God.", "answer": "TRUE", "explanation": "2 John 9: he “hath not God”. Whoever abides in it has both the Father and the Son."},
+    {"section": "3", "statement": "Gaius was a church member John did not know well.", "answer": "FALSE", "explanation": "3 John 1 calls him “the wellbeloved Gaius, whom I love in the truth”."},
+    {"section": "4", "statement": "The brethren Gaius helped took money from the Gentiles for their journey.", "answer": "FALSE", "explanation": "Verse 7: they went forth “taking nothing of the Gentiles”."},
+    {"section": "5", "statement": "Demetrius had a good report of all men and of the truth itself.", "answer": "TRUE", "explanation": "Verse 12 says this, and John adds his own record that it is true."}
+  ],
+  "closing": "John’s two short letters say one thing clearly: truth and love must walk together. Love without truth welcomes the deceiver. Truth without love becomes proud like Diotrephes. Are you walking in the truth? This week, is there someone serving God whom you can help, or something good you can choose to follow instead of what is evil?"
+}

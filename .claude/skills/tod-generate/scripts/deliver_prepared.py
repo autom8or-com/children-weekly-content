@@ -59,12 +59,21 @@ def check(spec, entry, cohort):
         return bad + ["translation must be KJV, the only text this check has"]
 
     kjv = json.loads((ROOT / "config/kjv/kjv.json").read_text(encoding="utf-8"))
-    book, chapters = re.fullmatch(r"(.+) (\d+(?:-\d+)?)", spec["passage"]).groups()
-    if book not in kjv:
-        return bad + [f"{book} is not in config/kjv/kjv.json"]
-    ends = [int(n) for n in chapters.split("-")]
-    verses = {f"{book} {c}:{i}": norm(v) for c in range(ends[0], ends[-1] + 1)
-              for i, v in enumerate(kjv[book][str(c)], 1)}
+    verses = {}
+    # A passage is one or more parts joined by " & ", e.g. "Mark 4", "1 John 4-5" or
+    # "2 John & 3 John". A part with no chapter is a one-chapter book.
+    for part in spec["passage"].split(" & "):
+        m = re.fullmatch(r"(.+?)(?: (\d+(?:-\d+)?))?", part.strip())
+        book, chapters = m.group(1), m.group(2)
+        if book not in kjv:
+            return bad + [f"{book} is not in config/kjv/kjv.json"]
+        if chapters is None:
+            if len(kjv[book]) != 1:
+                return bad + [f"{part} needs a chapter number"]
+            chapters = "1"
+        ends = [int(n) for n in chapters.split("-")]
+        verses.update({f"{book} {c}:{i}": norm(v) for c in range(ends[0], ends[-1] + 1)
+                       for i, v in enumerate(kjv[book][str(c)], 1)})
     for r in spec["round1"]:
         hits = [ref for ref, v in verses.items() if norm(r["phrase"]) in v]
         if hits != [r["reference"]]:
@@ -126,7 +135,7 @@ def main():
 
     files = {}
     for c, spec in specs.items():
-        slug = re.sub(r"\s", "", spec["passage"])
+        slug = re.sub(r"[^A-Za-z0-9-]", "", spec["passage"])
         files[c] = ROOT / "content" / c / f"{args.date}_GAME_{slug}" / f"Game_{COHORTS[c][1]}_{slug}.html"
         build(spec, files[c])
         print(f"Built: {files[c].relative_to(ROOT)}")
