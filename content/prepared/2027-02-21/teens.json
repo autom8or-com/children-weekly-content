@@ -1,0 +1,1126 @@
+{
+  "title": "QUIZ SUNDAY",
+  "passage": "Mark 6",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-02-21",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "minutes": 40,
+  "sections": [
+    {
+      "title": "Rejected in His own country",
+      "verses": "Mark 6:1-6"
+    },
+    {
+      "title": "The twelve sent out",
+      "verses": "Mark 6:7-13"
+    },
+    {
+      "title": "Herod and John the Baptist",
+      "verses": "Mark 6:14-29"
+    },
+    {
+      "title": "Five thousand fed",
+      "verses": "Mark 6:30-44"
+    },
+    {
+      "title": "Walking on the sea",
+      "verses": "Mark 6:45-56"
+    }
+  ],
+  "cohort": "TEENS",
+  "variants": {
+    "A": [
+      {
+        "q": "Where did Jesus go at the start of Mark 6?",
+        "options": [
+          "Into His own country",
+          "Jerusalem",
+          "Samaria",
+          "Egypt"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:1",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus teach on the sabbath day?",
+        "options": [
+          "In the market",
+          "On a ship",
+          "In the temple at Jerusalem",
+          "In the synagogue"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:2",
+        "level": "E"
+      },
+      {
+        "q": "What did the people call Jesus in verse 3?",
+        "options": [
+          "The son of David",
+          "The prophet Elias",
+          "The carpenter, the son of Mary",
+          "The King of the Jews"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:3",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about a prophet in verse 4?",
+        "options": [
+          "A prophet is honoured everywhere",
+          "A prophet is not without honour, but in his own country",
+          "A prophet must live in the wilderness",
+          "A prophet should never go home"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:4",
+        "level": "M"
+      },
+      {
+        "q": "Why could Jesus do no mighty work there except heal a few sick folk?",
+        "options": [
+          "He was tired",
+          "Because of their unbelief",
+          "It was the sabbath",
+          "His disciples were not there"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:5-6",
+        "level": "M"
+      },
+      {
+        "q": "What lesson do verses 1 to 6 teach about knowing Jesus?",
+        "options": [
+          "Being familiar with Jesus is not the same as believing in Him",
+          "Jesus cannot work anywhere",
+          "Only strangers can be saved",
+          "Carpenters cannot be prophets"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:1-6",
+        "level": "H"
+      },
+      {
+        "q": "How did Jesus send out the twelve?",
+        "options": [
+          "One by one",
+          "In groups of six",
+          "All together",
+          "Two and two"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:7",
+        "level": "E"
+      },
+      {
+        "q": "What power did Jesus give the twelve?",
+        "options": [
+          "Power over the Romans",
+          "Power to become rich",
+          "Power over unclean spirits",
+          "Power to change the weather"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:7",
+        "level": "E"
+      },
+      {
+        "q": "What were the twelve allowed to take for their journey?",
+        "options": [
+          "Bread and money",
+          "Two coats",
+          "A staff only",
+          "A bag of food"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:8",
+        "level": "E"
+      },
+      {
+        "q": "What were the twelve to do when a place would not receive them?",
+        "options": [
+          "Fight them",
+          "Shake off the dust under their feet for a testimony",
+          "Stay until they believed",
+          "Call down fire"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:11",
+        "level": "M"
+      },
+      {
+        "q": "What did the twelve preach?",
+        "options": [
+          "That men should repent",
+          "That men should pay taxes",
+          "That men should keep the feasts",
+          "That men should follow John"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:12",
+        "level": "E"
+      },
+      {
+        "q": "Why do you think Jesus told the twelve to take so little?",
+        "options": [
+          "Because He was poor",
+          "To make them suffer",
+          "Because bags were not allowed",
+          "So they would trust God to provide"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:8-9",
+        "level": "H"
+      },
+      {
+        "q": "Who did Herod think Jesus was?",
+        "options": [
+          "Elias",
+          "A Roman spy",
+          "Moses",
+          "John the Baptist risen from the dead"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:14,16",
+        "level": "E"
+      },
+      {
+        "q": "Why had Herod put John in prison?",
+        "options": [
+          "For stealing",
+          "For refusing to pay tax",
+          "For Herodias' sake, his brother Philip's wife",
+          "For preaching in Rome"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:17",
+        "level": "M"
+      },
+      {
+        "q": "What had John told Herod?",
+        "options": [
+          "You are a great king",
+          "It is not lawful for thee to have thy brother's wife",
+          "Build a new palace",
+          "Free the prisoners"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:18",
+        "level": "M"
+      },
+      {
+        "q": "How did Herod feel about John before the feast?",
+        "options": [
+          "He feared him, knowing he was a just man and an holy",
+          "He hated him",
+          "He never listened to him",
+          "He wanted to make him a priest"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:20",
+        "level": "M"
+      },
+      {
+        "q": "Why did Herod keep his promise even though he was exceeding sorry?",
+        "options": [
+          "For his oath's sake, and for the sake of those who sat with him",
+          "Because John asked him to",
+          "Because the law required it",
+          "Because he was happy"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:26",
+        "level": "H"
+      },
+      {
+        "q": "What did John's disciples do when they heard of his death?",
+        "options": [
+          "They fled to Egypt",
+          "They attacked the palace",
+          "They went to Jerusalem",
+          "They took up his body and laid it in a tomb"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:29",
+        "level": "E"
+      },
+      {
+        "q": "What did the apostles tell Jesus when they returned?",
+        "options": [
+          "That they had failed",
+          "That they wanted to go home",
+          "All things, what they had done and what they had taught",
+          "Nothing at all"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:30",
+        "level": "E"
+      },
+      {
+        "q": "Why did Jesus say, Come ye yourselves apart into a desert place, and rest a while?",
+        "options": [
+          "They were afraid of Herod",
+          "They had no leisure so much as to eat",
+          "It was the sabbath",
+          "They were sick"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:31",
+        "level": "M"
+      },
+      {
+        "q": "Why was Jesus moved with compassion toward the people?",
+        "options": [
+          "They were hungry",
+          "They were as sheep not having a shepherd",
+          "They were sick",
+          "They were poor"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:34",
+        "level": "M"
+      },
+      {
+        "q": "How much bread did the disciples say it would cost to feed the crowd?",
+        "options": [
+          "Two hundred pennyworth",
+          "Fifty pence",
+          "A thousand pieces of silver",
+          "Ten talents"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:37",
+        "level": "M"
+      },
+      {
+        "q": "How many loaves and fishes did they have?",
+        "options": [
+          "Seven loaves and a few fishes",
+          "Two loaves and five fishes",
+          "Twelve loaves",
+          "Five loaves and two fishes"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:38",
+        "level": "E"
+      },
+      {
+        "q": "How many baskets of fragments were taken up?",
+        "options": [
+          "Seven",
+          "Five",
+          "Twelve",
+          "Two"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:43",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do after sending the people away?",
+        "options": [
+          "He slept",
+          "He went to Herod",
+          "He departed into a mountain to pray",
+          "He went fishing"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:46",
+        "level": "E"
+      },
+      {
+        "q": "Why were the disciples toiling in rowing?",
+        "options": [
+          "The boat was broken",
+          "The wind was contrary unto them",
+          "They were lost",
+          "They had no sail"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:48",
+        "level": "E"
+      },
+      {
+        "q": "What did the disciples think Jesus was when they saw Him walking on the sea?",
+        "options": [
+          "A spirit",
+          "An angel",
+          "Peter",
+          "A fisherman"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:49",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say to the troubled disciples?",
+        "options": [
+          "Why are you rowing?",
+          "Go back to shore",
+          "Pray harder",
+          "Be of good cheer: it is I; be not afraid"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:50",
+        "level": "M"
+      },
+      {
+        "q": "Why were the disciples so amazed, according to verse 52?",
+        "options": [
+          "They had never seen the sea",
+          "They were asleep",
+          "They did not know Jesus",
+          "They considered not the miracle of the loaves, for their heart was hardened"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:52",
+        "level": "H"
+      },
+      {
+        "q": "What did the sick in Gennesaret ask to touch?",
+        "options": [
+          "His hands",
+          "His feet",
+          "The border of His garment",
+          "The ship"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:56",
+        "level": "E"
+      }
+    ],
+    "B": [
+      {
+        "q": "Who followed Jesus into His own country?",
+        "options": [
+          "The Pharisees",
+          "His disciples",
+          "Herod's soldiers",
+          "John the Baptist"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:1",
+        "level": "E"
+      },
+      {
+        "q": "What question did the astonished hearers ask in verse 2?",
+        "options": [
+          "From whence hath this man these things?",
+          "When will he leave?",
+          "Who is his teacher?",
+          "Is he a Roman?"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:2",
+        "level": "M"
+      },
+      {
+        "q": "Which of these is named as a brother of Jesus in verse 3?",
+        "options": [
+          "Peter",
+          "Andrew",
+          "Thomas",
+          "James"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:3",
+        "level": "E"
+      },
+      {
+        "q": "How did the people of His own country respond to Jesus?",
+        "options": [
+          "They made Him king",
+          "They all followed Him",
+          "They were offended at him",
+          "They brought Him gifts"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:3",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus marvel at?",
+        "options": [
+          "Their faith",
+          "Their kindness",
+          "Their unbelief",
+          "Their riches"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:6",
+        "level": "E"
+      },
+      {
+        "q": "How is the unbelief in Nazareth different from the faith of the woman who touched His garment in Mark 5?",
+        "options": [
+          "There is no difference",
+          "Faith receives from Jesus, while unbelief shuts people off from His mighty works",
+          "Unbelief is better",
+          "Faith only works in Nazareth"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:5-6",
+        "level": "H"
+      },
+      {
+        "q": "What did Jesus do after He left Nazareth, according to verse 6?",
+        "options": [
+          "He went round about the villages, teaching",
+          "He went back to carpentry",
+          "He stopped preaching",
+          "He went to Rome"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:6",
+        "level": "M"
+      },
+      {
+        "q": "What were the twelve told NOT to take?",
+        "options": [
+          "Sandals on their feet",
+          "A staff",
+          "Two coats",
+          "A friend to travel with"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:9",
+        "level": "M"
+      },
+      {
+        "q": "Where were the twelve to stay when they entered a house?",
+        "options": [
+          "Only one night",
+          "In the synagogue",
+          "Outside the city",
+          "There abide till they depart from that place"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:10",
+        "level": "M"
+      },
+      {
+        "q": "What did the twelve do for many who were sick?",
+        "options": [
+          "Sent them to doctors",
+          "Gave them money",
+          "Anointed them with oil and healed them",
+          "Told them to wait"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:13",
+        "level": "E"
+      },
+      {
+        "q": "What did the twelve cast out?",
+        "options": [
+          "Money changers",
+          "Many devils",
+          "Roman soldiers",
+          "Lepers from the city"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:13",
+        "level": "E"
+      },
+      {
+        "q": "What does the sending of the twelve teach us about Jesus' work?",
+        "options": [
+          "He shares His work with His followers and gives them power to do it",
+          "He works alone only",
+          "Only one person can serve God",
+          "Preaching is not important"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:7-13",
+        "level": "H"
+      },
+      {
+        "q": "Besides John the Baptist, who did others say Jesus was?",
+        "options": [
+          "Elias, or one of the prophets",
+          "Herod",
+          "Caesar",
+          "Abraham"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:15",
+        "level": "E"
+      },
+      {
+        "q": "Who had a quarrel against John and wanted to kill him?",
+        "options": [
+          "Herod",
+          "Pilate",
+          "Caiaphas",
+          "Herodias"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:19",
+        "level": "E"
+      },
+      {
+        "q": "What did Herod do on his birthday?",
+        "options": [
+          "Went to the temple",
+          "Freed John",
+          "Made a supper for his lords, high captains and chief estates of Galilee",
+          "Travelled to Rome"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:21",
+        "level": "M"
+      },
+      {
+        "q": "What did Herod promise the damsel?",
+        "options": [
+          "A new house",
+          "Whatsoever she asked, unto the half of his kingdom",
+          "A horse",
+          "A place in the army"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:22-23",
+        "level": "E"
+      },
+      {
+        "q": "What does the story of Herod teach about foolish promises and fear of people?",
+        "options": [
+          "Promises never matter",
+          "Pride and fear of others can lead us to do terrible wrong",
+          "Kings can do anything",
+          "It is always good to keep any oath"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:26",
+        "level": "H"
+      },
+      {
+        "q": "Who did the damsel ask for advice about what to request?",
+        "options": [
+          "Her mother",
+          "Herod",
+          "John",
+          "The captains"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:24",
+        "level": "E"
+      },
+      {
+        "q": "How did the apostles travel to the desert place?",
+        "options": [
+          "On donkeys",
+          "On foot",
+          "By chariot",
+          "By ship privately"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:32",
+        "level": "E"
+      },
+      {
+        "q": "What did the people do when they saw Jesus and the apostles leaving?",
+        "options": [
+          "They went home",
+          "They stayed in the city",
+          "They ran afoot out of all cities and got there before them",
+          "They sent soldiers"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:33",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus do for the crowd before He fed them?",
+        "options": [
+          "He sent them away",
+          "He asked them for money",
+          "He began to teach them many things",
+          "He told them to fast"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:34",
+        "level": "M"
+      },
+      {
+        "q": "What did the disciples first suggest Jesus should do with the crowd?",
+        "options": [
+          "Feed them fish",
+          "Send them away to buy bread",
+          "Teach them longer",
+          "Let them sleep"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:36",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say to the disciples in verse 37?",
+        "options": [
+          "Give ye them to eat",
+          "Send them home",
+          "Go and fish",
+          "Pray for bread"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:37",
+        "level": "E"
+      },
+      {
+        "q": "How did the people sit?",
+        "options": [
+          "On benches",
+          "In a long line",
+          "In the ship",
+          "In ranks, by hundreds, and by fifties"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:40",
+        "level": "M"
+      },
+      {
+        "q": "Where did Jesus tell His disciples to go by ship?",
+        "options": [
+          "Capernaum",
+          "Jerusalem",
+          "Tyre",
+          "Bethsaida"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:45",
+        "level": "M"
+      },
+      {
+        "q": "At what time did Jesus come to them walking on the sea?",
+        "options": [
+          "At noon",
+          "At sunset",
+          "About the fourth watch of the night",
+          "In the morning after breakfast"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:48",
+        "level": "M"
+      },
+      {
+        "q": "What happened when Jesus went up into the ship?",
+        "options": [
+          "The ship sank",
+          "The wind ceased",
+          "It began to rain",
+          "The disciples jumped out"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:51",
+        "level": "E"
+      },
+      {
+        "q": "Where did they land after crossing over?",
+        "options": [
+          "The land of Gennesaret",
+          "Egypt",
+          "Judaea",
+          "Samaria"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:53",
+        "level": "E"
+      },
+      {
+        "q": "How did the people of that region bring the sick to Jesus?",
+        "options": [
+          "They carried them about in beds",
+          "They wrote letters",
+          "They waited at home",
+          "They sent money"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:55",
+        "level": "E"
+      },
+      {
+        "q": "What happened to as many as touched Him?",
+        "options": [
+          "They fell asleep",
+          "They became afraid",
+          "They went blind",
+          "They were made whole"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:56",
+        "level": "E"
+      }
+    ],
+    "C": [
+      {
+        "q": "On which day did Jesus begin to teach in the synagogue of His own country?",
+        "options": [
+          "The first day",
+          "The Passover",
+          "The sabbath day",
+          "The day of Pentecost"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:2",
+        "level": "E"
+      },
+      {
+        "q": "What did the people wonder was given to Jesus?",
+        "options": [
+          "Gold and silver",
+          "Wisdom and mighty works",
+          "A crown",
+          "A new coat"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:2",
+        "level": "E"
+      },
+      {
+        "q": "Whose son did the people say Jesus was?",
+        "options": [
+          "The son of Mary",
+          "The son of Herod",
+          "The son of Zebedee",
+          "The son of Elias"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:3",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus say a prophet is without honour?",
+        "options": [
+          "In Jerusalem",
+          "In Rome",
+          "In the wilderness",
+          "In his own country, among his own kin and in his own house"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:4",
+        "level": "M"
+      },
+      {
+        "q": "What little did Jesus do in His own country?",
+        "options": [
+          "Fed five thousand",
+          "Raised the dead",
+          "Walked on water",
+          "Laid His hands on a few sick folk and healed them"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:5",
+        "level": "M"
+      },
+      {
+        "q": "What does Jesus marvelling at their unbelief tell us?",
+        "options": [
+          "Jesus did not care",
+          "Unbelief is normal and fine",
+          "God wants us to trust Him, and unbelief grieves Him",
+          "Miracles need no faith at all"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:6",
+        "level": "H"
+      },
+      {
+        "q": "Who did Jesus call and send out in verse 7?",
+        "options": [
+          "The seventy",
+          "The twelve",
+          "The crowd",
+          "The scribes"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:7",
+        "level": "E"
+      },
+      {
+        "q": "What were the twelve to wear on their feet?",
+        "options": [
+          "Sandals",
+          "Nothing",
+          "Boots",
+          "Two pairs of shoes"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:9",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about Sodom and Gomorrha in verse 11?",
+        "options": [
+          "It shall be more tolerable for them in the day of judgment than for that city",
+          "They will be rebuilt",
+          "They were good cities",
+          "Nothing"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:11",
+        "level": "H"
+      },
+      {
+        "q": "Which of these did the twelve NOT take on their journey?",
+        "options": [
+          "A staff",
+          "Sandals",
+          "Money in their purse",
+          "A coat"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:8",
+        "level": "M"
+      },
+      {
+        "q": "What did the twelve preach that men should do?",
+        "options": [
+          "Rest",
+          "Fight",
+          "Repent",
+          "Trade"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:12",
+        "level": "E"
+      },
+      {
+        "q": "How did the twelve heal many that were sick?",
+        "options": [
+          "With herbs",
+          "They anointed them with oil",
+          "With water from Jordan",
+          "They did not heal anyone"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:13",
+        "level": "M"
+      },
+      {
+        "q": "What did Herod say about Jesus when he heard of Him?",
+        "options": [
+          "He is a carpenter",
+          "It is John, whom I beheaded: he is risen from the dead",
+          "He is a Roman",
+          "He is my friend"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:16",
+        "level": "E"
+      },
+      {
+        "q": "Who was Herodias?",
+        "options": [
+          "His brother Philip's wife whom Herod had married",
+          "Herod's sister",
+          "John's mother",
+          "A servant"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:17",
+        "level": "M"
+      },
+      {
+        "q": "What did Herod do when he heard John?",
+        "options": [
+          "He laughed",
+          "He ran away",
+          "He slept",
+          "He did many things, and heard him gladly"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:20",
+        "level": "M"
+      },
+      {
+        "q": "Why did Herodias' daughter please Herod?",
+        "options": [
+          "She sang",
+          "She cooked",
+          "She danced",
+          "She read a poem"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:22",
+        "level": "E"
+      },
+      {
+        "q": "How did Herod feel when the damsel made her request?",
+        "options": [
+          "Glad",
+          "Proud",
+          "Exceeding sorry",
+          "Angry at John"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:26",
+        "level": "E"
+      },
+      {
+        "q": "What does John's courage before Herod teach us?",
+        "options": [
+          "Never speak to leaders",
+          "Stand for what is right even when it costs us",
+          "Only speak when it is safe",
+          "Keep quiet about sin"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:18",
+        "level": "H"
+      },
+      {
+        "q": "What did the apostles do when they came back to Jesus?",
+        "options": [
+          "They gathered and told Him all things",
+          "They went to sleep",
+          "They went to Herod",
+          "They went fishing"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:30",
+        "level": "E"
+      },
+      {
+        "q": "What kind of place did Jesus take the apostles to for rest?",
+        "options": [
+          "A city",
+          "A palace",
+          "A synagogue",
+          "A desert place"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:31",
+        "level": "E"
+      },
+      {
+        "q": "To what did Jesus compare the crowd?",
+        "options": [
+          "Wolves",
+          "Lost coins",
+          "Birds of the air",
+          "Sheep not having a shepherd"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:34",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus make the people sit down?",
+        "options": [
+          "In the sea",
+          "In houses",
+          "On the green grass",
+          "On the mountain top"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:39",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do before breaking the loaves?",
+        "options": [
+          "He asked who was hungry",
+          "He looked up to heaven, and blessed",
+          "He counted the people",
+          "He sent for more bread"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:41",
+        "level": "M"
+      },
+      {
+        "q": "How many men ate of the loaves?",
+        "options": [
+          "About five thousand",
+          "About four thousand",
+          "About two hundred",
+          "About twelve thousand"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:44",
+        "level": "E"
+      },
+      {
+        "q": "What does the feeding of the five thousand show about Jesus?",
+        "options": [
+          "He can take a little given to Him and meet a great need",
+          "Food is not important",
+          "Only the disciples ate",
+          "The crowd brought their own food"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:41-44",
+        "level": "H"
+      },
+      {
+        "q": "Where was Jesus when the ship was in the midst of the sea?",
+        "options": [
+          "Asleep in the ship",
+          "In Bethsaida",
+          "In the water",
+          "Alone on the land"
+        ],
+        "answer": 3,
+        "ref": "Mark 6:47",
+        "level": "M"
+      },
+      {
+        "q": "Why did the disciples cry out when they saw Jesus?",
+        "options": [
+          "They were happy",
+          "The ship was sinking",
+          "They thought He was a spirit",
+          "They were hungry"
+        ],
+        "answer": 2,
+        "ref": "Mark 6:49",
+        "level": "E"
+      },
+      {
+        "q": "How did the disciples feel after the wind ceased?",
+        "options": [
+          "Bored",
+          "Sore amazed in themselves beyond measure",
+          "Angry",
+          "Sleepy"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:51",
+        "level": "M"
+      },
+      {
+        "q": "What did the people of Gennesaret do straightway when Jesus came out of the ship?",
+        "options": [
+          "They ignored Him",
+          "They knew Him",
+          "They threw stones",
+          "They left the town"
+        ],
+        "answer": 1,
+        "ref": "Mark 6:54",
+        "level": "E"
+      },
+      {
+        "q": "Where did people lay the sick when Jesus entered villages and cities?",
+        "options": [
+          "In the streets",
+          "In the temple",
+          "By the sea",
+          "In the fields"
+        ],
+        "answer": 0,
+        "ref": "Mark 6:56",
+        "level": "E"
+      }
+    ]
+  },
+  "debrief": [
+    "In Nazareth, people knew Jesus well but did not believe. How can someone grow up around church and still not truly believe?",
+    "John told Herod the truth even though it cost him. When is it hard for you to stand for what is right?",
+    "The disciples gave Jesus five loaves and two fishes. What small thing can you give Jesus this week?"
+  ],
+  "closing": "Jesus was rejected at home, sent His disciples out with nothing but trust in God, and fed five thousand with five loaves. On the stormy sea He said, Be of good cheer: it is I; be not afraid. Do not be like Nazareth, close to Jesus but not believing. Trust Him with the little you have and with the storms you face."
+}

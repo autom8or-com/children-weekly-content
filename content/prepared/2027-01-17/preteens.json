@@ -1,0 +1,586 @@
+{
+  "title": "QUIZ SUNDAY",
+  "passage": "Mark 1",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-01-17",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "minutes": 25,
+  "sections": [
+    {
+      "title": "John prepares the way",
+      "verses": "Mark 1:1-8"
+    },
+    {
+      "title": "Baptism and temptation",
+      "verses": "Mark 1:9-13"
+    },
+    {
+      "title": "Jesus preaches and calls fishermen",
+      "verses": "Mark 1:14-20"
+    },
+    {
+      "title": "Authority in Capernaum",
+      "verses": "Mark 1:21-34"
+    },
+    {
+      "title": "Prayer, preaching and a leper",
+      "verses": "Mark 1:35-45"
+    }
+  ],
+  "cohort": "PRE-TEENS",
+  "variants": {
+    "A": [
+      {
+        "q": "What did John eat?",
+        "options": [
+          "Locusts and wild honey",
+          "Bread and fish",
+          "Manna and quail",
+          "Figs and olives"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:6",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus come from to be baptized?",
+        "options": [
+          "Bethlehem of Judaea",
+          "Jerusalem",
+          "Capernaum",
+          "Nazareth of Galilee"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "What did the voice from heaven say?",
+        "options": [
+          "This is a prophet of God",
+          "Go and preach in Galilee",
+          "Thou art my beloved Son, in whom I am well pleased",
+          "Prepare ye the way of the Lord"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:11",
+        "level": "E"
+      },
+      {
+        "q": "How long was Jesus in the wilderness, tempted of Satan?",
+        "options": [
+          "Seven days",
+          "Forty days",
+          "Twelve days",
+          "Three days"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "What two things did Jesus tell people to do in verse 15?",
+        "options": [
+          "Fast and pray",
+          "Repent and believe the gospel",
+          "Give and serve",
+          "Go and tell"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus promise to make Simon and Andrew?",
+        "options": [
+          "Fishers of men",
+          "Kings of Israel",
+          "Rich men",
+          "Priests in the temple"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:17",
+        "level": "E"
+      },
+      {
+        "q": "What did James and John leave behind to follow Jesus?",
+        "options": [
+          "Their farm",
+          "Their jobs as tax collectors",
+          "Their sheep",
+          "Their father Zebedee in the ship with the hired servants"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:20",
+        "level": "M"
+      },
+      {
+        "q": "What did the unclean spirit call Jesus?",
+        "options": [
+          "The Son of David",
+          "A prophet from Galilee",
+          "The Holy One of God",
+          "The carpenter"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:24",
+        "level": "E"
+      },
+      {
+        "q": "Whose mother-in-law lay sick of a fever?",
+        "options": [
+          "Andrew's",
+          "James's",
+          "Simon's",
+          "John's"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:30",
+        "level": "E"
+      },
+      {
+        "q": "What did Simon's wife's mother do as soon as the fever left her?",
+        "options": [
+          "She went to sleep",
+          "She ministered unto them",
+          "She went to the synagogue",
+          "She told the whole city"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:31",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus do a great while before day?",
+        "options": [
+          "He went to a solitary place and prayed",
+          "He went fishing",
+          "He went to the temple",
+          "He ate with His disciples"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:35",
+        "level": "E"
+      },
+      {
+        "q": "What did the leper say to Jesus?",
+        "options": [
+          "Have mercy on me, thou Son of David",
+          "Lord, I am not worthy",
+          "Give me money",
+          "If thou wilt, thou canst make me clean"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do before He healed the leper?",
+        "options": [
+          "He sent him to the priest first",
+          "He asked for his name",
+          "He prayed for an hour",
+          "Moved with compassion, He put forth His hand and touched him"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:41",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus tell the healed leper to do?",
+        "options": [
+          "Tell everyone",
+          "Follow Him",
+          "Say nothing to any man, but shew himself to the priest",
+          "Go back to his village quietly and never come back"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:44",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus say to the unclean spirit?",
+        "options": [
+          "Speak again",
+          "Hold thy peace, and come out of him",
+          "Go to the swine",
+          "Who art thou?"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:25",
+        "level": "E"
+      }
+    ],
+    "B": [
+      {
+        "q": "What was John clothed with?",
+        "options": [
+          "Fine linen",
+          "Camel's hair and a girdle of a skin",
+          "A priest's robe",
+          "Purple and scarlet"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:6",
+        "level": "E"
+      },
+      {
+        "q": "Who baptized Jesus?",
+        "options": [
+          "John",
+          "Peter",
+          "Andrew",
+          "The high priest"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "In what river was Jesus baptized?",
+        "options": [
+          "Nile",
+          "Euphrates",
+          "Tigris",
+          "Jordan"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "How did the Spirit descend upon Jesus?",
+        "options": [
+          "Like fire",
+          "Like a strong wind",
+          "Like a dove",
+          "Like rain"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:10",
+        "level": "E"
+      },
+      {
+        "q": "Who ministered to Jesus in the wilderness?",
+        "options": [
+          "John the Baptist",
+          "His mother",
+          "The angels",
+          "The disciples"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say was fulfilled in verse 15?",
+        "options": [
+          "The law",
+          "The time",
+          "The temple",
+          "The prophets' work"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say was at hand?",
+        "options": [
+          "The kingdom of God",
+          "The harvest",
+          "The Passover",
+          "The judgment of Rome"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "What were James and John doing when Jesus called them?",
+        "options": [
+          "Casting nets",
+          "Counting money",
+          "Praying",
+          "Mending their nets in the ship"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:19",
+        "level": "E"
+      },
+      {
+        "q": "In which town did Jesus enter the synagogue on the sabbath?",
+        "options": [
+          "Nazareth",
+          "Jerusalem",
+          "Bethany",
+          "Capernaum"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:21",
+        "level": "E"
+      },
+      {
+        "q": "What happened to Jesus' fame after He cast out the unclean spirit?",
+        "options": [
+          "It faded",
+          "It reached Rome",
+          "It spread abroad throughout all the region round about Galilee",
+          "Nobody spoke of it"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:28",
+        "level": "E"
+      },
+      {
+        "q": "How did Jesus heal Simon's wife's mother?",
+        "options": [
+          "He spoke from far away",
+          "He took her by the hand and lifted her up",
+          "He put mud on her eyes",
+          "He sent her to the priest"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:31",
+        "level": "E"
+      },
+      {
+        "q": "Who was gathered together at the door?",
+        "options": [
+          "All the city",
+          "The twelve",
+          "The scribes",
+          "The Roman soldiers"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:33",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus go to pray?",
+        "options": [
+          "Into a solitary place",
+          "Into the synagogue",
+          "Into Simon's house",
+          "Onto a ship"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:35",
+        "level": "E"
+      },
+      {
+        "q": "How did the leper come to Jesus?",
+        "options": [
+          "Shouting from far away",
+          "Walking behind Him quietly",
+          "Sending a friend",
+          "Beseeching Him and kneeling down"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say when He touched the leper?",
+        "options": [
+          "Go in peace",
+          "Thy sins are forgiven",
+          "I will; be thou clean",
+          "Rise and walk"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:41",
+        "level": "E"
+      }
+    ],
+    "C": [
+      {
+        "q": "With what did John say the coming one would baptize?",
+        "options": [
+          "Fire only",
+          "Water",
+          "The Holy Ghost",
+          "Oil"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:8",
+        "level": "E"
+      },
+      {
+        "q": "In those days, where did Jesus travel from?",
+        "options": [
+          "Egypt",
+          "Nazareth of Galilee",
+          "Samaria",
+          "Bethlehem"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "Where did the voice that spoke to Jesus come from?",
+        "options": [
+          "From heaven",
+          "From the crowd",
+          "From John",
+          "From the wilderness"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:11",
+        "level": "E"
+      },
+      {
+        "q": "Who tempted Jesus in the wilderness?",
+        "options": [
+          "The Pharisees",
+          "The wild beasts",
+          "Herod",
+          "Satan"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus preach when He came into Galilee?",
+        "options": [
+          "The law of the Pharisees",
+          "The history of Israel",
+          "The rules of the temple",
+          "The gospel of the kingdom of God"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:14",
+        "level": "E"
+      },
+      {
+        "q": "Where was Jesus walking when He saw Simon and Andrew?",
+        "options": [
+          "In the temple courts",
+          "On a mountain",
+          "By the sea of Galilee",
+          "In Jerusalem"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "What job did Simon and Andrew have?",
+        "options": [
+          "Tax collectors",
+          "Fishers",
+          "Carpenters",
+          "Shepherds"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "How many men did Jesus call in verses 16 to 20?",
+        "options": [
+          "Four",
+          "Two",
+          "Three",
+          "Twelve"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:16-20",
+        "level": "M"
+      },
+      {
+        "q": "On what day did Jesus teach in the synagogue at Capernaum?",
+        "options": [
+          "The sabbath day",
+          "The first day",
+          "The day of Pentecost",
+          "The Passover"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:21",
+        "level": "E"
+      },
+      {
+        "q": "After the synagogue, whose house did Jesus enter?",
+        "options": [
+          "The house of Zebedee",
+          "The house of the ruler",
+          "The house of Levi",
+          "The house of Simon and Andrew"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:29",
+        "level": "E"
+      },
+      {
+        "q": "What was wrong with Simon's wife's mother?",
+        "options": [
+          "Leprosy",
+          "Blindness",
+          "A fever",
+          "She could not walk"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:30",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do for the sick and possessed brought to Him at evening?",
+        "options": [
+          "Sent them home",
+          "Healed many and cast out many devils",
+          "Told them to come back tomorrow",
+          "Only prayed for them"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:34",
+        "level": "E"
+      },
+      {
+        "q": "What was the leper sure that Jesus could do?",
+        "options": [
+          "Make him rich",
+          "Make him clean, if He was willing",
+          "Make him a disciple",
+          "Make him a priest"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What moved Jesus to heal the leper?",
+        "options": [
+          "Compassion",
+          "Anger",
+          "Fear",
+          "Money"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:41",
+        "level": "E"
+      },
+      {
+        "q": "What did the healed leper do instead of obeying Jesus' charge?",
+        "options": [
+          "He went to the temple quietly",
+          "He followed Jesus",
+          "He went home and hid",
+          "He went out and began to publish it much"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:45",
+        "level": "M"
+      }
+    ]
+  },
+  "debrief": [
+    "What did Jesus say to Simon and Andrew, and what did they do?",
+    "How did Jesus show He cared for the leper?",
+    "Jesus prayed early in the morning. When can you pray to God?"
+  ],
+  "closing": "Jesus is God's beloved Son. He called fishermen to follow Him, healed the sick and made the leper clean because He cared. He still calls you to come after Him. Will you follow Him this week?"
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+/*FONTS*/
+:root{--main:__MAIN__;--tint:__TINT__;--r:__RADIUS__;--w:__WEIGHT__;--read:__READ__;--ink:#1B1F3B;--gold:#F5B700}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:'Bricolage Grotesque',Arial,sans-serif}
+#app{max-width:720px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:16px 16px 0}
+header{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:600;padding-bottom:10px;border-bottom:3px solid var(--main)}
+main{flex:1;padding:18px 0;display:flex;flex-direction:column;gap:16px}
+h1,h2,p{margin:0}
+h1{font-size:40px;line-height:1.05;font-weight:var(--w);color:var(--main);letter-spacing:-.02em}
+h2{font-size:24px;line-height:1.25;font-weight:600}
+.lead{font-size:18px;line-height:1.45}.note{font-size:15px;line-height:1.45;opacity:.85}
+.q{font-family:var(--read);font-size:21px;line-height:1.4}
+label{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600}
+input,select{font:inherit;font-size:18px;min-height:50px;padding:0 12px;border:2px solid var(--ink);border-radius:var(--r);background:#fff;color:var(--ink)}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;min-height:56px;padding:12px 14px;border:2px solid var(--ink);border-radius:var(--r);background:#fff;color:var(--ink);font-family:var(--read);font-size:18px;line-height:1.35;cursor:pointer}
+.opt b{font-family:'Bricolage Grotesque',Arial,sans-serif;min-width:24px}
+.opt.on{background:var(--gold)}
+.bar{height:8px;border-radius:4px;background:var(--tint);overflow:hidden}.bar i{display:block;height:100%;background:var(--main)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid button{min-height:44px;padding:0;font-size:15px}
+.grid button.done{background:var(--tint)}.grid button.here{outline:3px solid var(--main)}
+.score{font-size:76px;font-weight:var(--w);color:var(--main);line-height:1}
+.box{padding:14px;border-radius:var(--r);background:var(--tint);font-size:17px;line-height:1.5}
+#ctl{position:sticky;bottom:0;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 14px;background:#fff;border-top:1px solid var(--tint)}
+button{min-height:52px;padding:0 16px;border:2px solid var(--ink);border-radius:var(--r);background:#fff;color:var(--ink);font:var(--w) 17px 'Bricolage Grotesque',Arial,sans-serif;cursor:pointer;flex:1 1 auto}
+button.gold{background:var(--gold)}button.main{background:var(--main);color:#fff;border-color:var(--main)}
+button:disabled{opacity:.4}
+button:focus-visible,.opt:focus-visible,input:focus-visible{outline:4px solid #57B8F7;outline-offset:2px}
+@media (min-width:900px){h1{font-size:54px}.q{font-size:24px}.opt{font-size:20px}}
+</style>
+</head>
+<body>
+<div id="app">
+<header><span id="label"></span><span id="right"></span></header>
+<main id="main" aria-live="polite"></main>
+<div id="ctl"></div>
+</div>
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+function hash(str) { let h = 2166136261; for (const c of str) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed) { return () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function shuffle(list, r) { const a = list.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const answerOf = (v, qi) => (D.v[v].k[qi] + 4 * 16 - (qi * 3 + D.salt) % 4) % 4;
+const LETTERS = 'ABCD';
+
+let s = null;
+try { s = JSON.parse(localStorage.getItem(D.key)); } catch (e) {}
+const save = () => { try { localStorage.setItem(D.key, JSON.stringify(s)); } catch (e) {} };
+
+function start(name, group, seat) {
+  const variant = 'ABC'[(seat - 1) % 3], r = rng(hash([D.key, name.toLowerCase(), group, seat].join('|')));
+  const qs = D.v[variant].q;
+  const order = shuffle(qs.map((_, i) => i), r).map((qi) => ({ qi, opts: shuffle([0, 1, 2, 3], r) }));
+  s = { name, group, seat, variant, order, picks: Array(qs.length).fill(null), i: 0, started: Date.now(), done: false };
+  save(); draw();
+}
+function finish() {
+  s.score = s.order.reduce((n, o, i) => n + (s.picks[i] !== null && o.opts[s.picks[i]] === answerOf(s.variant, o.qi) ? 1 : 0), 0);
+  s.done = true; s.i = 0; s.finished = Date.now(); save(); draw();
+}
+
+function drawStart() {
+  $('label').textContent = D.name + ' Quiz Sunday, ' + D.date; $('right').textContent = '';
+  const m = $('main'), c = $('ctl');
+  m.append(el('h1', '', D.passage), el('p', 'lead', 'Open your Bible. Every question is from ' + D.passage + ' (' + D.translation + '). Work on your own.'));
+  const name = el('input'); name.autocomplete = 'name'; name.placeholder = 'Your first and last name';
+  const group = el('select'); ['Group 1', 'Group 2'].forEach((g, i) => { const o = el('option', '', g); o.value = i + 1; group.append(o); });
+  const seat = el('input'); seat.type = 'number'; seat.inputMode = 'numeric'; seat.min = 1; seat.max = 60; seat.placeholder = 'Ask your teacher';
+  const l1 = el('label', '', 'Name'); l1.append(name); const l2 = el('label', '', 'Group'); l2.append(group); const l3 = el('label', '', 'Seat number'); l3.append(seat);
+  m.append(l1, l2, l3, el('p', 'note', 'You have ' + D.minutes + ' minutes and ' + D.v.A.q.length + ' questions. You can only submit once.'));
+  const go = el('button', 'gold', 'Start quiz');
+  const ok = () => { go.disabled = !(name.value.trim().length > 1 && +seat.value >= 1); };
+  name.oninput = seat.oninput = ok; ok();
+  go.onclick = () => start(name.value.trim(), +group.value, Math.floor(+seat.value));
+  c.append(go);
+}
+
+function drawQuestion() {
+  const o = s.order[s.i], q = D.v[s.variant].q[o.qi], m = $('main'), c = $('ctl');
+  const left = Math.max(0, D.minutes * 60000 - (Date.now() - s.started)), mins = Math.ceil(left / 60000);
+  $('label').textContent = s.name + ' · Seat ' + s.seat;
+  $('right').textContent = left ? mins + ' min left' : 'Time is up';
+  const answered = s.picks.filter((p) => p !== null).length;
+  const bar = el('div', 'bar'), fill = el('i'); fill.style.width = answered / s.order.length * 100 + '%'; bar.append(fill);
+  m.append(bar, el('h2', '', 'Question ' + (s.i + 1) + ' of ' + s.order.length), el('p', 'q', q.q));
+  const opts = el('div', 'opts');
+  o.opts.forEach((oi, pos) => {
+    const b = el('button', 'opt' + (s.picks[s.i] === pos ? ' on' : '')); b.setAttribute('aria-pressed', s.picks[s.i] === pos);
+    b.append(el('b', '', LETTERS[pos]), el('span', '', q.o[oi]));
+    b.onclick = () => { s.picks[s.i] = pos; save(); draw(); };
+    opts.append(b);
+  });
+  m.append(opts);
+  const grid = el('div', 'grid');
+  s.order.forEach((_, i) => { const b = el('button', (s.picks[i] !== null ? 'done' : '') + (i === s.i ? ' here' : ''), i + 1); b.onclick = () => { s.i = i; save(); draw(); }; grid.append(b); });
+  m.append(el('p', 'note', answered + ' of ' + s.order.length + ' answered. Tap a number to jump.'), grid);
+  const back = el('button', '', 'Back'); back.disabled = s.i === 0; back.onclick = () => { s.i--; save(); draw(); };
+  const next = el('button', 'gold', 'Next'); next.hidden = s.i === s.order.length - 1; next.onclick = () => { s.i++; save(); draw(); scrollTo(0, 0); };
+  const sub = el('button', 'main', 'Submit');
+  sub.onclick = () => {
+    const missing = s.order.length - answered;
+    if (confirm((missing ? missing + ' question' + (missing > 1 ? 's are' : ' is') + ' not answered. ' : '') + 'Submit now? You cannot change your answers after this.')) finish();
+  };
+  c.append(back, next, sub);
+}
+
+function drawDone() {
+  const m = $('main'); $('label').textContent = D.name + ' Quiz Sunday, ' + D.date; $('right').textContent = D.passage;
+  const code = s.variant + '-' + s.seat + '-' + (hash(D.key + s.name + s.score) % 900 + 100);
+  m.append(el('h2', '', 'Submitted. Well done, ' + s.name.split(' ')[0] + '!'), el('p', 'score', s.score + ' / ' + s.order.length));
+  const box = el('div', 'box');
+  box.append(el('div', '', 'Group ' + s.group + ' · Seat ' + s.seat + ' · Variant ' + s.variant), el('div', '', 'Check code: ' + code));
+  m.append(box, el('p', 'lead', 'Show this screen to your teacher. We will go through the answers together.'), el('p', 'note', D.closing));
+}
+
+function draw() {
+  $('main').replaceChildren(); $('ctl').replaceChildren();
+  if (!s) drawStart(); else if (s.done) drawDone(); else drawQuestion();
+}
+setInterval(() => { if (s && !s.done) $('right').textContent = Math.max(0, Math.ceil((D.minutes * 60000 - (Date.now() - s.started)) / 60000)) + ' min left'; }, 20000);
+draw();
+</script>
+</body>
+</html>

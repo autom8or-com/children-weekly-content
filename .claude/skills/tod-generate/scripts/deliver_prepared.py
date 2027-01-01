@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-TOD: deliver a prepared (already approved) Game Sunday
+TOD: deliver a prepared (already approved) Game or Quiz Sunday
 
 For a rotation entry that has a "prepared" folder, this:
-  1. checks the specs and every Find & Quote phrase against config/kjv/kjv.json
-  2. builds one interactive HTML game per cohort (no Word documents)
-  3. archives both files in NocoDB (a failure here is a warning, not a stop)
-  4. posts both files to the Telegram topic as attachments, in one message group
+  1. checks the specs against config/kjv/kjv.json: every Find & Quote phrase for a
+     game, and every question's structure and verse reference for a quiz
+  2. builds the HTML files for each cohort (no Word documents): one game, or a
+     phone quiz plus a leader pack (answer keys and printable sheets)
+  3. archives the files in NocoDB (a failure here is a warning, not a stop)
+  4. posts the files to the Telegram topic as attachments, in one message group
 
 Nothing is sent if step 1 or 2 fails. The Telegram post is never retried
 automatically, so the group cannot receive it twice from one run.
@@ -31,6 +33,7 @@ from datetime import date
 from pathlib import Path
 
 from build_game_html import build
+from build_quiz_html import build_leader, build_quiz
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
@@ -50,21 +53,54 @@ def check(spec, entry, cohort):
         bad.append(f"passage {spec['passage']} is not the scheduled {entry[cohort]['passage']}")
     if spec.get("extra") != "Psalms 19:7-11":
         bad.append("Psalms 19:7-11 is missing")
-    for name in ("round1", "round2", "round3"):
-        if len(spec[name]) != 5:
-            bad.append(f"{name} must have 5 items")
-    if any(r["answer"] not in ("TRUE", "FALSE") for r in spec["round3"]):
-        bad.append("round3 answers must be TRUE or FALSE")
+    quiz = entry["activity"] == "QUIZ"
+    if quiz:
+        variants = spec.get("variants", {})
+        if sorted(variants) != ["A", "B", "C"]:
+            return bad + ["a quiz needs variants A, B and C"]
+        if len({len(q) for q in variants.values()}) != 1 or len(variants["A"]) < 10:
+            bad.append("variants A, B and C must have the same number of questions, at least 10")
+        for v, qs in variants.items():
+            for i, q in enumerate(qs, 1):
+                opts = q.get("options", [])
+                if len(opts) != 4 or len(set(opts)) != 4 or not all(o.strip() for o in opts):
+                    bad.append(f"variant {v} question {i} needs 4 different options")
+                if q.get("answer") not in (0, 1, 2, 3):
+                    bad.append(f"variant {v} question {i} answer must be 0, 1, 2 or 3")
+        if not spec.get("debrief") or not spec.get("closing"):
+            bad.append("a quiz needs debrief questions and a closing")
+    else:
+        for name in ("round1", "round2", "round3"):
+            if len(spec[name]) != 5:
+                bad.append(f"{name} must have 5 items")
+        if any(r["answer"] not in ("TRUE", "FALSE") for r in spec["round3"]):
+            bad.append("round3 answers must be TRUE or FALSE")
     if spec.get("translation") != "KJV":
         return bad + ["translation must be KJV, the only text this check has"]
 
     kjv = json.loads((ROOT / "config/kjv/kjv.json").read_text(encoding="utf-8"))
-    book, chapters = re.fullmatch(r"(.+) (\d+(?:-\d+)?)", spec["passage"]).groups()
-    if book not in kjv:
-        return bad + [f"{book} is not in config/kjv/kjv.json"]
-    ends = [int(n) for n in chapters.split("-")]
-    verses = {f"{book} {c}:{i}": norm(v) for c in range(ends[0], ends[-1] + 1)
-              for i, v in enumerate(kjv[book][str(c)], 1)}
+    verses = {}
+    # A passage is one or more parts joined by " & ", e.g. "Mark 4", "1 John 4-5" or
+    # "2 John & 3 John". A part with no chapter is a one-chapter book.
+    for part in spec["passage"].split(" & "):
+        m = re.fullmatch(r"(.+?)(?: (\d+(?:-\d+)?))?", part.strip())
+        book, chapters = m.group(1), m.group(2)
+        if book not in kjv:
+            return bad + [f"{book} is not in config/kjv/kjv.json"]
+        if chapters is None:
+            if len(kjv[book]) != 1:
+                return bad + [f"{part} needs a chapter number"]
+            chapters = "1"
+        ends = [int(n) for n in chapters.split("-")]
+        verses.update({f"{book} {c}:{i}": norm(v) for c in range(ends[0], ends[-1] + 1)
+                       for i, v in enumerate(kjv[book][str(c)], 1)})
+    if quiz:
+        for v, qs in spec["variants"].items():
+            for i, q in enumerate(qs, 1):
+                first = re.split(r"[-,]", q.get("ref", ""))[0].strip()
+                if first not in verses:
+                    bad.append(f"variant {v} question {i}: {q.get('ref')} is not a verse in {spec['passage']}")
+        return bad
     for r in spec["round1"]:
         hits = [ref for ref, v in verses.items() if norm(r["phrase"]) in v]
         if hits != [r["reference"]]:
@@ -72,10 +108,10 @@ def check(spec, entry, cohort):
     return bad
 
 
-def archive(path, cohort, entry):
+def archive(path, cohort, entry, file_type):
     cmd = [sys.executable, str(HERE / "nocodb_upload.py"), "--file", str(path), "--sunday-date", entry["date"],
-           "--cohort", COHORTS[cohort][0], "--activity", "GAME", "--passage", entry[cohort]["passage"],
-           "--file-type", "GAME_SLIDES"]
+           "--cohort", COHORTS[cohort][0], "--activity", entry["activity"], "--passage", entry[cohort]["passage"],
+           "--file-type", file_type]
     try:
         run = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
         if run.returncode == 0:
@@ -116,20 +152,31 @@ def main():
     schedule = json.loads((ROOT / "config/rotation.json").read_text(encoding="utf-8"))["schedule"]
     entry = next((e for e in schedule if e["date"] == args.date), None)
     if not entry or not entry.get("prepared"):
-        sys.exit(f"NOT SENT: {args.date} has no prepared game in config/rotation.json.")
+        sys.exit(f"NOT SENT: {args.date} has no prepared content in config/rotation.json.")
 
     specs = {c: json.loads((ROOT / entry["prepared"] / f"{c}.json").read_text(encoding="utf-8")) for c in COHORTS}
     problems = [f"{c}: {p}" for c, spec in specs.items() for p in check(spec, entry, c)]
     if problems:
         sys.exit("NOT SENT: fix these first:\n- " + "\n- ".join(problems))
-    print("Checks passed: schedule, structure and every Find & Quote phrase (KJV).")
+    print("Checks passed: schedule, structure and " + ("every question and verse reference" if entry["activity"] == "QUIZ" else "every Find & Quote phrase") + " (KJV).")
 
-    files = {}
+    files = []  # (path, cohort, NocoDB file type)
+    quiz = entry["activity"] == "QUIZ"
     for c, spec in specs.items():
-        slug = re.sub(r"\s", "", spec["passage"])
-        files[c] = ROOT / "content" / c / f"{args.date}_GAME_{slug}" / f"Game_{COHORTS[c][1]}_{slug}.html"
-        build(spec, files[c])
-        print(f"Built: {files[c].relative_to(ROOT)}")
+        slug = re.sub(r"[^A-Za-z0-9-]", "", spec["passage"])
+        folder = ROOT / "content" / c / f"{args.date}_{entry['activity']}_{slug}"
+        if quiz:
+            # The quiz file holds all three variants; the leader pack holds the keys.
+            made = [(folder / f"Quiz_{COHORTS[c][1]}_{slug}.html", "QUIZ_VARIANT_A"),
+                    (folder / f"Quiz_Leader_{COHORTS[c][1]}_{slug}.html", "QUIZ_ANSWER_KEYS")]
+            build_quiz(spec, made[0][0])
+            build_leader(spec, made[1][0])
+        else:
+            made = [(folder / f"Game_{COHORTS[c][1]}_{slug}.html", "GAME_SHEET")]
+            build(spec, made[0][0])
+        for path, kind in made:
+            files.append((path, c, kind))
+            print(f"Built: {path.relative_to(ROOT)}")
     if args.dry_run:
         print("Dry run: nothing archived or sent.")
         return
@@ -139,19 +186,23 @@ def main():
         sys.exit("NOT SENT: TELEGRAM_BOT_TOKEN or the chat ID is not set.")
 
     day = date.fromisoformat(args.date)
-    caption = (f"TOD Game Sunday, {day.day} {day:%B %Y}\n"
+    how = ("Quiz files: share with the teens to open on their phones. Leader packs: answer keys and "
+           "printable sheets, for teachers only. No internet is needed after download."
+           if quiz else
+           "Download on a laptop or phone and open in Chrome or Edge. No internet is needed after that. "
+           "Arrow keys, a clicker or a swipe move the game along.")
+    caption = (f"TOD {'Quiz' if quiz else 'Game'} Sunday, {day.day} {day:%B %Y}\n"
                f"Teens: {entry['teens']['passage']} + Psalms 19:7-11\n"
-               f"Pre-Teens: {entry['preteens']['passage']} + Psalms 19:7-11\n\n"
-               "Download on a laptop and open in Chrome or Edge. No internet is needed after that. "
-               "Arrow keys or a clicker move the game along.")
+               f"Pre-Teens: {entry['preteens']['passage']} + Psalms 19:7-11\n\n" + how)
+    paths = [f[0] for f in files]
     if args.test_chat:
-        send(list(files.values()), "TEST\n" + caption, chat, None)
+        send(paths, "TEST\n" + caption, chat, None)
         print("Test sent.")
         return
-    for c, path in files.items():
-        archive(path, c, entry)
-    send(list(files.values()), caption, chat, os.environ.get("TELEGRAM_TOPIC_ID"))
-    print("SENT: both games posted to Telegram.")
+    for path, c, kind in files:
+        archive(path, c, entry, kind)
+    send(paths, caption, chat, os.environ.get("TELEGRAM_TOPIC_ID"))
+    print(f"SENT: {len(paths)} files posted to Telegram.")
 
 
 if __name__ == "__main__":

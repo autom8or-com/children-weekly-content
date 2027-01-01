@@ -1,0 +1,40 @@
+{
+  "title": "GAME SUNDAY",
+  "passage": "2 John & 3 John",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-01-10",
+  "cohort": "PRE-TEENS",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "teams": 2,
+  "principle": "God’s children walk in the truth and love one another. We stay away from lies about Jesus, we help people who serve God, and we copy what is good.",
+  "sections": [
+    {"title": "Walking in truth and love", "verses": "2 John 1-6"},
+    {"title": "Watch out for deceivers", "verses": "2 John 7-11"},
+    {"title": "Gaius walks in the truth", "verses": "3 John 1-4"},
+    {"title": "Helping those who serve God", "verses": "3 John 5-8"},
+    {"title": "Diotrephes and Demetrius", "verses": "3 John 9-14"}
+  ],
+  "round1": [
+    {"section": "1", "phrase": "that we love one another", "reference": "2 John 1:5"},
+    {"section": "2", "phrase": "receive him not into your house", "reference": "2 John 1:10"},
+    {"section": "3", "phrase": "I wish above all things that thou mayest prosper and be in health", "reference": "3 John 1:2"},
+    {"section": "4", "phrase": "for his name’s sake they went forth", "reference": "3 John 1:7"},
+    {"section": "5", "phrase": "follow not that which is evil, but that which is good", "reference": "3 John 1:11"}
+  ],
+  "round2": [
+    {"section": "1", "question": "What made John rejoice greatly in 2 John verse 4?", "answer": "He found some of the lady’s children walking in truth (verse 4). It makes God’s servants happy when children live the way God says."},
+    {"section": "2", "question": "What is a deceiver, and what does John say a deceiver will not confess in verse 7?", "answer": "A deceiver is someone who spreads lies. These deceivers would not confess that Jesus Christ has come in the flesh (verse 7). We should not welcome their teaching (verse 10)."},
+    {"section": "3", "question": "Who was Gaius, and what two things did John wish for him in 3 John verse 2?", "answer": "Gaius was a dear friend John loved in the truth (verse 1). John wished that he would prosper and be in health, even as his soul prospered (verse 2)."},
+    {"section": "4", "question": "How did Gaius treat the brethren and strangers who came to him?", "answer": "He was faithful to them (verse 5). He helped them on their journey in a way that pleased God (verse 6). We can help people who serve God too."},
+    {"section": "5", "question": "Diotrephes wanted to be first. What did he do that was wrong?", "answer": "He would not receive John, spoke bad words against him, refused to welcome the brethren and put people out of the church (verses 9-10). Wanting to be first made him unkind."}
+  ],
+  "round3": [
+    {"section": "1", "statement": "John wrote his letter to the elect lady and her children.", "answer": "TRUE", "explanation": "2 John 1: “unto the elect lady and her children”."},
+    {"section": "2", "statement": "John says we should welcome anyone into our house, even if they teach lies about Jesus.", "answer": "FALSE", "explanation": "Verse 10: “receive him not into your house, neither bid him God speed”."},
+    {"section": "3", "statement": "John’s greatest joy was to hear that his children walk in truth.", "answer": "TRUE", "explanation": "3 John 4: “I have no greater joy than to hear that my children walk in truth.”"},
+    {"section": "4", "statement": "Diotrephes loved to be first among the people.", "answer": "TRUE", "explanation": "Verse 9: he “loveth to have the preeminence among them”."},
+    {"section": "5", "statement": "John wanted to write everything with ink and pen instead of visiting.", "answer": "FALSE", "explanation": "Verses 13-14: he would not write with ink and pen, because he hoped to see Gaius and speak face to face."}
+  ],
+  "closing": "John was happiest when God’s children walked in the truth. Gaius helped God’s workers, and Demetrius had a good name. Diotrephes only wanted to be first. Which one do you want to be like? This week, choose one good thing to copy, and one way to help someone who serves God."
+}

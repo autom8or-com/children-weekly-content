@@ -74,9 +74,10 @@ pip3 install -q requests 2>/dev/null || pip3 install -q --break-system-packages 
 python3 .claude/skills/tod-generate/scripts/deliver_prepared.py [DATE]
 ```
 
-It checks the KJV phrases, builds one interactive HTML game per cohort, archives them in NocoDB
-and posts the files to the Telegram topic. Then report its output and go straight to Step 7,
-adding only the two new `.html` files:
+It checks the content against the KJV, builds the HTML files for each cohort (one game for a
+GAME entry; a phone quiz and a leader pack for a QUIZ entry), archives them in NocoDB and posts
+the files to the Telegram topic. Then report its output and go straight to Step 7, adding only
+the new `.html` files:
 - `SENT` → done. Mention any NocoDB `WARNING`.
 - `NOT SENT` → nothing was posted. Report the reason. Do not edit the content to get past a check.
 - `UNCERTAIN` → do not run it again. Ask Odun to check the Telegram topic.
