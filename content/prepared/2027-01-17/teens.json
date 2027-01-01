@@ -1,0 +1,1126 @@
+{
+  "title": "QUIZ SUNDAY",
+  "passage": "Mark 1",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-01-17",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "minutes": 40,
+  "sections": [
+    {
+      "title": "John prepares the way",
+      "verses": "Mark 1:1-8"
+    },
+    {
+      "title": "Baptism and temptation",
+      "verses": "Mark 1:9-13"
+    },
+    {
+      "title": "Jesus preaches and calls fishermen",
+      "verses": "Mark 1:14-20"
+    },
+    {
+      "title": "Authority in Capernaum",
+      "verses": "Mark 1:21-34"
+    },
+    {
+      "title": "Prayer, preaching and a leper",
+      "verses": "Mark 1:35-45"
+    }
+  ],
+  "cohort": "TEENS",
+  "variants": {
+    "A": [
+      {
+        "q": "How does Mark describe the opening of his book in verse 1?",
+        "options": [
+          "The beginning of the gospel of Jesus Christ, the Son of God",
+          "The book of the generation of Jesus Christ",
+          "The words of John the Baptist",
+          "The acts of the apostles"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:1",
+        "level": "E"
+      },
+      {
+        "q": "What did John preach in the wilderness?",
+        "options": [
+          "The law of Moses",
+          "The coming of the Roman kingdom",
+          "The rebuilding of the temple",
+          "The baptism of repentance for the remission of sins"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:4",
+        "level": "E"
+      },
+      {
+        "q": "What did John eat?",
+        "options": [
+          "Bread and fish",
+          "Manna and quail",
+          "Locusts and wild honey",
+          "Figs and olives"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:6",
+        "level": "E"
+      },
+      {
+        "q": "The prophecy in verses 2 and 3 speaks of a messenger who would do what?",
+        "options": [
+          "Rule over Israel",
+          "Prepare the way of the Lord",
+          "Build a new temple",
+          "Judge the nations"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:2-3",
+        "level": "M"
+      },
+      {
+        "q": "Why did John say he was not worthy to unloose the latchet of the coming one's shoes?",
+        "options": [
+          "Because he was younger",
+          "Because the coming one was mightier than he",
+          "Because he was a priest",
+          "Because he was not a Jew"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:7",
+        "level": "M"
+      },
+      {
+        "q": "What difference does John draw between his baptism and the baptism Jesus would bring?",
+        "options": [
+          "John baptized with water, Jesus would baptize with the Holy Ghost",
+          "John used the Jordan, Jesus would use the sea",
+          "John baptized adults, Jesus would baptize children",
+          "There is no difference"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:8",
+        "level": "H"
+      },
+      {
+        "q": "Where did Jesus come from to be baptized?",
+        "options": [
+          "Bethlehem of Judaea",
+          "Jerusalem",
+          "Capernaum",
+          "Nazareth of Galilee"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus see as He came up out of the water?",
+        "options": [
+          "A pillar of fire",
+          "An angel holding a scroll",
+          "The heavens opened and the Spirit like a dove descending upon Him",
+          "A bright star"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:10",
+        "level": "E"
+      },
+      {
+        "q": "What did the voice from heaven say?",
+        "options": [
+          "This is a prophet of God",
+          "Go and preach in Galilee",
+          "Thou art my beloved Son, in whom I am well pleased",
+          "Prepare ye the way of the Lord"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:11",
+        "level": "E"
+      },
+      {
+        "q": "Who drove Jesus into the wilderness?",
+        "options": [
+          "Satan",
+          "The Spirit",
+          "John the Baptist",
+          "The Pharisees"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:12",
+        "level": "M"
+      },
+      {
+        "q": "How long was Jesus in the wilderness, tempted of Satan?",
+        "options": [
+          "Forty days",
+          "Seven days",
+          "Twelve days",
+          "Three days"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "What does the baptism scene show about who Jesus is?",
+        "options": [
+          "He was only a good teacher",
+          "He was a follower of John",
+          "He needed forgiveness like everyone else",
+          "The Father calls Him His beloved Son and the Spirit comes upon Him"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:10-11",
+        "level": "H"
+      },
+      {
+        "q": "When did Jesus come into Galilee preaching?",
+        "options": [
+          "Before John was born",
+          "After the Passover",
+          "When Herod died",
+          "After John was put in prison"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:14",
+        "level": "M"
+      },
+      {
+        "q": "What two things did Jesus tell people to do in verse 15?",
+        "options": [
+          "Fast and pray",
+          "Give and serve",
+          "Repent and believe the gospel",
+          "Go and tell"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "What were Simon and Andrew doing when Jesus called them?",
+        "options": [
+          "Mending nets",
+          "Casting a net into the sea",
+          "Selling fish in the market",
+          "Sleeping in the boat"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus promise to make Simon and Andrew?",
+        "options": [
+          "Fishers of men",
+          "Kings of Israel",
+          "Rich men",
+          "Priests in the temple"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:17",
+        "level": "E"
+      },
+      {
+        "q": "How quickly did the fishermen follow Jesus?",
+        "options": [
+          "Straightway",
+          "After a week",
+          "After asking their families",
+          "After finishing their work"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:18",
+        "level": "M"
+      },
+      {
+        "q": "What did James and John leave behind to follow Jesus?",
+        "options": [
+          "Their farm",
+          "Their jobs as tax collectors",
+          "Their sheep",
+          "Their father Zebedee in the ship with the hired servants"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:20",
+        "level": "M"
+      },
+      {
+        "q": "Why were the people in the synagogue astonished at Jesus' teaching?",
+        "options": [
+          "He spoke many languages",
+          "He read from a new book",
+          "He taught as one that had authority, and not as the scribes",
+          "He shouted loudly"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:22",
+        "level": "M"
+      },
+      {
+        "q": "What did the unclean spirit call Jesus?",
+        "options": [
+          "The Son of David",
+          "The Holy One of God",
+          "A prophet from Galilee",
+          "The carpenter"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:24",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say to the unclean spirit?",
+        "options": [
+          "Speak again",
+          "Hold thy peace, and come out of him",
+          "Go to the swine",
+          "Who art thou?"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:25",
+        "level": "E"
+      },
+      {
+        "q": "Whose mother-in-law lay sick of a fever?",
+        "options": [
+          "Simon's",
+          "Andrew's",
+          "James's",
+          "John's"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:30",
+        "level": "E"
+      },
+      {
+        "q": "What did Simon's wife's mother do as soon as the fever left her?",
+        "options": [
+          "She went to sleep",
+          "She went to the synagogue",
+          "She told the whole city",
+          "She ministered unto them"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:31",
+        "level": "M"
+      },
+      {
+        "q": "Why did Jesus not allow the devils to speak?",
+        "options": [
+          "Because they spoke lies",
+          "Because it was the sabbath",
+          "Because they knew Him",
+          "Because the crowd was too loud"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:34",
+        "level": "H"
+      },
+      {
+        "q": "What did Jesus do a great while before day?",
+        "options": [
+          "He went fishing",
+          "He went to the temple",
+          "He went to a solitary place and prayed",
+          "He ate with His disciples"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:35",
+        "level": "E"
+      },
+      {
+        "q": "When the disciples said, All men seek for thee, what did Jesus answer?",
+        "options": [
+          "Let us stay here",
+          "Let us go into the next towns, that I may preach there also",
+          "Send them away",
+          "Bring them to me"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:37-38",
+        "level": "M"
+      },
+      {
+        "q": "What did the leper say to Jesus?",
+        "options": [
+          "If thou wilt, thou canst make me clean",
+          "Have mercy on me, thou Son of David",
+          "Lord, I am not worthy",
+          "Give me money"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do before He healed the leper?",
+        "options": [
+          "He sent him to the priest first",
+          "He asked for his name",
+          "He prayed for an hour",
+          "Moved with compassion, He put forth His hand and touched him"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:41",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus tell the healed leper to do?",
+        "options": [
+          "Tell everyone",
+          "Follow Him",
+          "Go back to his village quietly and never come back",
+          "Say nothing to any man, but shew himself to the priest"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:44",
+        "level": "M"
+      },
+      {
+        "q": "What was the result of the leper publishing the matter abroad?",
+        "options": [
+          "Jesus became king",
+          "The priests believed",
+          "Jesus could no more openly enter into the city",
+          "The leper became sick again"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:45",
+        "level": "H"
+      }
+    ],
+    "B": [
+      {
+        "q": "What do the prophets' words in verses 2 and 3 speak of?",
+        "options": [
+          "Words of King David about a shepherd",
+          "A messenger and a voice in the wilderness preparing the way",
+          "Words of Moses about the law",
+          "Words of Jonah about Nineveh"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:2-3",
+        "level": "M"
+      },
+      {
+        "q": "Where did John baptize?",
+        "options": [
+          "In the wilderness, in the river of Jordan",
+          "In the temple",
+          "In the sea of Galilee",
+          "In Nazareth"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:4-5",
+        "level": "E"
+      },
+      {
+        "q": "What was John clothed with?",
+        "options": [
+          "Fine linen",
+          "A priest's robe",
+          "Purple and scarlet",
+          "Camel's hair and a girdle of a skin"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:6",
+        "level": "E"
+      },
+      {
+        "q": "What did the people do as they were baptized by John?",
+        "options": [
+          "They sang psalms",
+          "They gave money",
+          "They confessed their sins",
+          "They fasted"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:5",
+        "level": "E"
+      },
+      {
+        "q": "Who went out to John to be baptized?",
+        "options": [
+          "Only the priests",
+          "Only the Romans",
+          "All the land of Judaea, and they of Jerusalem",
+          "Only John's family"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:5",
+        "level": "M"
+      },
+      {
+        "q": "What does John's message teach about how we should get ready for Jesus?",
+        "options": [
+          "By becoming rich",
+          "By repenting and turning from sin",
+          "By moving to the wilderness",
+          "By eating locusts"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:4",
+        "level": "H"
+      },
+      {
+        "q": "Who baptized Jesus?",
+        "options": [
+          "John",
+          "Peter",
+          "Andrew",
+          "The high priest"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "In what river was Jesus baptized?",
+        "options": [
+          "Nile",
+          "Euphrates",
+          "Tigris",
+          "Jordan"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "How did the Spirit descend upon Jesus?",
+        "options": [
+          "Like fire",
+          "Like a strong wind",
+          "Like rain",
+          "Like a dove"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:10",
+        "level": "E"
+      },
+      {
+        "q": "Who ministered to Jesus in the wilderness?",
+        "options": [
+          "John the Baptist",
+          "His mother",
+          "The angels",
+          "The disciples"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "What was with Jesus in the wilderness besides Satan and the angels?",
+        "options": [
+          "The Pharisees",
+          "The wild beasts",
+          "His brothers",
+          "A great crowd"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:13",
+        "level": "M"
+      },
+      {
+        "q": "What happened to Jesus immediately after His baptism?",
+        "options": [
+          "The Spirit drove Him into the wilderness",
+          "He went home to Nazareth",
+          "He called His disciples",
+          "He preached in the temple"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:12",
+        "level": "H"
+      },
+      {
+        "q": "What did Jesus say was fulfilled in verse 15?",
+        "options": [
+          "The time",
+          "The law",
+          "The temple",
+          "The prophets' work"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say was at hand?",
+        "options": [
+          "The harvest",
+          "The Passover",
+          "The judgment of Rome",
+          "The kingdom of God"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:15",
+        "level": "E"
+      },
+      {
+        "q": "Who was Andrew?",
+        "options": [
+          "John's father",
+          "A scribe",
+          "Simon's brother",
+          "A tax collector"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "What were James and John doing when Jesus called them?",
+        "options": [
+          "Casting nets",
+          "Mending their nets in the ship",
+          "Counting money",
+          "Praying"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:19",
+        "level": "E"
+      },
+      {
+        "q": "What does the fishermen leaving their nets teach about following Jesus?",
+        "options": [
+          "Fishing is sinful",
+          "Following Jesus comes before everything else",
+          "Work is not important",
+          "Families do not matter"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:18-20",
+        "level": "H"
+      },
+      {
+        "q": "Who was the father of James and John?",
+        "options": [
+          "Zebedee",
+          "Jonas",
+          "Alphaeus",
+          "Joseph"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:19-20",
+        "level": "M"
+      },
+      {
+        "q": "In which town did Jesus enter the synagogue on the sabbath?",
+        "options": [
+          "Nazareth",
+          "Jerusalem",
+          "Bethany",
+          "Capernaum"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:21",
+        "level": "E"
+      },
+      {
+        "q": "What did the people say after the unclean spirit came out?",
+        "options": [
+          "This man is a deceiver",
+          "He does this by Beelzebub",
+          "What new doctrine is this? for with authority commandeth he even the unclean spirits",
+          "Let us make him king"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:27",
+        "level": "M"
+      },
+      {
+        "q": "What happened to Jesus' fame after He cast out the unclean spirit?",
+        "options": [
+          "It faded",
+          "It reached Rome",
+          "It spread abroad throughout all the region round about Galilee",
+          "Nobody spoke of it"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:28",
+        "level": "E"
+      },
+      {
+        "q": "How did Jesus heal Simon's wife's mother?",
+        "options": [
+          "He spoke from far away",
+          "He took her by the hand and lifted her up",
+          "He put mud on her eyes",
+          "He sent her to the priest"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:31",
+        "level": "E"
+      },
+      {
+        "q": "When did the people bring the sick to Jesus?",
+        "options": [
+          "At even, when the sun did set",
+          "At noon",
+          "At midnight",
+          "On the next sabbath"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:32",
+        "level": "M"
+      },
+      {
+        "q": "Who was gathered together at the door?",
+        "options": [
+          "The twelve",
+          "The scribes",
+          "The Roman soldiers",
+          "All the city"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:33",
+        "level": "E"
+      },
+      {
+        "q": "Where did Jesus go to pray?",
+        "options": [
+          "Into the synagogue",
+          "Into Simon's house",
+          "Onto a ship",
+          "Into a solitary place"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:35",
+        "level": "E"
+      },
+      {
+        "q": "What reason did Jesus give for going to the next towns?",
+        "options": [
+          "To rest",
+          "To find food",
+          "That He might preach there also, for therefore came He forth",
+          "To escape the crowds forever"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:38",
+        "level": "M"
+      },
+      {
+        "q": "How did the leper come to Jesus?",
+        "options": [
+          "Shouting from far away",
+          "Beseeching Him and kneeling down",
+          "Walking behind Him quietly",
+          "Sending a friend"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say when He touched the leper?",
+        "options": [
+          "I will; be thou clean",
+          "Go in peace",
+          "Thy sins are forgiven",
+          "Rise and walk"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:41",
+        "level": "E"
+      },
+      {
+        "q": "What did Moses command for a cleansed leper, according to verse 44?",
+        "options": [
+          "To offer for his cleansing the things Moses commanded",
+          "To wash seven times",
+          "To stay outside the city",
+          "To shave his head"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:44",
+        "level": "M"
+      },
+      {
+        "q": "Why did Jesus stay in desert places after healing the leper?",
+        "options": [
+          "He wanted to be alone forever",
+          "The priests chased Him away",
+          "He was tired of preaching",
+          "The healed man published it so much that Jesus could not openly enter the city"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:45",
+        "level": "H"
+      }
+    ],
+    "C": [
+      {
+        "q": "Mark calls Jesus two things in verse 1. What are they?",
+        "options": [
+          "Son of David, King of Israel",
+          "Prophet and teacher",
+          "Jesus Christ, the Son of God",
+          "Carpenter and rabbi"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:1",
+        "level": "E"
+      },
+      {
+        "q": "What did the voice crying in the wilderness say to do?",
+        "options": [
+          "Build the walls",
+          "Prepare ye the way of the Lord, make his paths straight",
+          "Flee from the city",
+          "Keep the sabbath"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:3",
+        "level": "E"
+      },
+      {
+        "q": "For what purpose was John's baptism of repentance?",
+        "options": [
+          "For the remission of sins",
+          "For joining the temple choir",
+          "For becoming a Roman citizen",
+          "For healing the sick"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:4",
+        "level": "M"
+      },
+      {
+        "q": "Who did John say was coming after him?",
+        "options": [
+          "Elijah",
+          "The high priest",
+          "A king from Rome",
+          "One mightier than he"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:7",
+        "level": "E"
+      },
+      {
+        "q": "With what did John say the coming one would baptize?",
+        "options": [
+          "Fire only",
+          "Water",
+          "Oil",
+          "The Holy Ghost"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:8",
+        "level": "E"
+      },
+      {
+        "q": "What was the main job God gave John, according to verses 2 to 8?",
+        "options": [
+          "To start a new religion",
+          "To fight the Romans",
+          "To prepare people for Jesus",
+          "To write the law"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:2-8",
+        "level": "H"
+      },
+      {
+        "q": "In those days, where did Jesus travel from?",
+        "options": [
+          "Egypt",
+          "Nazareth of Galilee",
+          "Samaria",
+          "Bethlehem"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:9",
+        "level": "E"
+      },
+      {
+        "q": "When did Jesus see the heavens opened?",
+        "options": [
+          "Straightway coming up out of the water",
+          "Before His baptism",
+          "In the wilderness",
+          "At night"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:10",
+        "level": "M"
+      },
+      {
+        "q": "Where did the voice that spoke to Jesus come from?",
+        "options": [
+          "From heaven",
+          "From the crowd",
+          "From John",
+          "From the wilderness"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:11",
+        "level": "E"
+      },
+      {
+        "q": "Who tempted Jesus in the wilderness?",
+        "options": [
+          "The Pharisees",
+          "The wild beasts",
+          "Herod",
+          "Satan"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:13",
+        "level": "E"
+      },
+      {
+        "q": "How does Mark describe the Spirit sending Jesus to the wilderness?",
+        "options": [
+          "The Spirit invited Him",
+          "The Spirit followed Him",
+          "The Spirit driveth Him",
+          "The Spirit forbade Him"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:12",
+        "level": "M"
+      },
+      {
+        "q": "What do verses 12 and 13 show us about Jesus facing temptation?",
+        "options": [
+          "Jesus avoided all trouble",
+          "Jesus faced temptation and God cared for Him",
+          "Jesus was alone without God",
+          "Jesus gave in to Satan"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:12-13",
+        "level": "H"
+      },
+      {
+        "q": "What did Jesus preach when He came into Galilee?",
+        "options": [
+          "The law of the Pharisees",
+          "The gospel of the kingdom of God",
+          "The history of Israel",
+          "The rules of the temple"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:14",
+        "level": "E"
+      },
+      {
+        "q": "Which of these did Jesus NOT say in verse 15?",
+        "options": [
+          "The time is fulfilled",
+          "The kingdom of God is at hand",
+          "Repent ye, and believe the gospel",
+          "Build ye a house for the Lord"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:15",
+        "level": "M"
+      },
+      {
+        "q": "Where was Jesus walking when He saw Simon and Andrew?",
+        "options": [
+          "In the temple courts",
+          "On a mountain",
+          "In Jerusalem",
+          "By the sea of Galilee"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "What job did Simon and Andrew have?",
+        "options": [
+          "Tax collectors",
+          "Carpenters",
+          "Fishers",
+          "Shepherds"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:16",
+        "level": "E"
+      },
+      {
+        "q": "How many men did Jesus call in verses 16 to 20?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Twelve"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:16-20",
+        "level": "M"
+      },
+      {
+        "q": "What does Jesus' call, Come ye after me, and I will make you to become fishers of men, mean for us?",
+        "options": [
+          "We must all become fishermen",
+          "Following Jesus means helping bring others to Him",
+          "Only fishermen can follow Jesus",
+          "We should stop working"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:17",
+        "level": "H"
+      },
+      {
+        "q": "On what day did Jesus teach in the synagogue at Capernaum?",
+        "options": [
+          "The sabbath day",
+          "The first day",
+          "The day of Pentecost",
+          "The Passover"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:21",
+        "level": "E"
+      },
+      {
+        "q": "What did the man with the unclean spirit ask Jesus?",
+        "options": [
+          "Where dost thou live?",
+          "Who is thy father?",
+          "Wilt thou heal me?",
+          "Art thou come to destroy us?"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:24",
+        "level": "M"
+      },
+      {
+        "q": "What happened when the unclean spirit came out?",
+        "options": [
+          "The man died",
+          "It entered a pig",
+          "Nothing happened",
+          "It tore him and cried with a loud voice"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:26",
+        "level": "M"
+      },
+      {
+        "q": "After the synagogue, whose house did Jesus enter?",
+        "options": [
+          "The house of Zebedee",
+          "The house of the ruler",
+          "The house of Simon and Andrew",
+          "The house of Levi"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:29",
+        "level": "E"
+      },
+      {
+        "q": "What was wrong with Simon's wife's mother?",
+        "options": [
+          "Leprosy",
+          "A fever",
+          "Blindness",
+          "She could not walk"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:30",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do for the sick and possessed brought to Him at evening?",
+        "options": [
+          "Healed many and cast out many devils",
+          "Sent them home",
+          "Told them to come back tomorrow",
+          "Only prayed for them"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:34",
+        "level": "E"
+      },
+      {
+        "q": "Who followed after Jesus when He went to pray?",
+        "options": [
+          "Simon and they that were with him",
+          "The Pharisees",
+          "The crowd",
+          "The leper"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:36",
+        "level": "M"
+      },
+      {
+        "q": "What do verses 35 to 38 teach about Jesus' priorities?",
+        "options": [
+          "He wanted to be famous",
+          "He did not care about people",
+          "He preferred to stay in one town",
+          "He put prayer and preaching before popularity"
+        ],
+        "answer": 3,
+        "ref": "Mark 1:35-38",
+        "level": "H"
+      },
+      {
+        "q": "What was the leper sure that Jesus could do?",
+        "options": [
+          "Make him rich",
+          "Make him a disciple",
+          "Make him clean, if He was willing",
+          "Make him a priest"
+        ],
+        "answer": 2,
+        "ref": "Mark 1:40",
+        "level": "E"
+      },
+      {
+        "q": "What moved Jesus to heal the leper?",
+        "options": [
+          "Anger",
+          "Compassion",
+          "Fear",
+          "Money"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:41",
+        "level": "E"
+      },
+      {
+        "q": "How soon did the leprosy leave the man?",
+        "options": [
+          "After three days",
+          "As soon as Jesus had spoken, immediately",
+          "After he washed",
+          "The next morning"
+        ],
+        "answer": 1,
+        "ref": "Mark 1:42",
+        "level": "M"
+      },
+      {
+        "q": "What did the healed leper do instead of obeying Jesus' charge?",
+        "options": [
+          "He went out and began to publish it much",
+          "He went to the temple quietly",
+          "He followed Jesus",
+          "He went home and hid"
+        ],
+        "answer": 0,
+        "ref": "Mark 1:45",
+        "level": "M"
+      }
+    ]
+  },
+  "debrief": [
+    "John prepared the way by calling people to repent. What needs preparing in your own heart for Jesus?",
+    "The fishermen left their nets straightway. What might Jesus be asking you to leave behind to follow Him?",
+    "Jesus rose early to pray before a busy day. How could you make time to pray this week?"
+  ],
+  "closing": "Mark begins fast: John prepares the way, the Father calls Jesus His beloved Son, and Jesus calls, teaches, heals and prays. His word has authority over sickness, devils and our lives. He says to you, Repent ye, and believe the gospel. Come after Him."
+}
