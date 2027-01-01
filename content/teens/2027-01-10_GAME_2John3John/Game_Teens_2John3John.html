@@ -31,6 +31,19 @@ h1{font-weight:var(--w);line-height:1.02;letter-spacing:-.02em}
 button{min-height:60px;padding:0 22px;border:3px solid var(--ink);border-radius:var(--r);background:#fff;color:var(--ink);font:var(--w) 24px 'Bricolage Grotesque',Arial,sans-serif;cursor:pointer}
 button.on,button.gold{background:var(--gold)}button.tint{background:var(--tint)}
 button:focus-visible{outline:4px solid #57B8F7;outline-offset:2px}
+/* Phones and narrow windows: a scrolling layout instead of the scaled 16:9 stage */
+html.m,html.m body{height:auto;overflow:auto}
+.m #stage{position:static;width:auto;height:auto;min-height:100vh;min-height:100dvh;transform:none!important;padding:16px 16px 0;gap:12px}
+.m #top{font-size:14px;gap:12px}
+.m #main{justify-content:flex-start;gap:14px;padding:8px 0}
+.m .huge{font-size:52px}.m .big{font-size:36px}.m .mid{font-size:30px}.m .small{font-size:24px}
+.m .lead{font-size:18px}.m .note{font-size:16px}.m .read{font-size:17px}.m .close{font-size:18px}
+.m .q{font-size:22px}.m .a{font-size:17px;padding:12px 14px}.m .a.ref{font-size:22px}
+.m .sides{font-size:20px;gap:12px}.m .sides div{padding:12px 8px;border-width:2px}
+.m .bars{height:auto;min-height:180px;gap:16px;font-size:15px}.m .bars b{font-size:24px}
+.m .row{flex-wrap:wrap;gap:8px;font-size:15px}.m .row span.grow{display:none}
+.m button{min-height:48px;padding:0 14px;font-size:16px;border-width:2px;flex:1 1 auto}
+.m #ctl{position:sticky;bottom:0;padding:10px 0 14px;background:#fff}.m .dark #ctl{background:var(--main)}
 </style>
 </head>
 <body>
@@ -38,7 +51,7 @@ button:focus-visible{outline:4px solid #57B8F7;outline-offset:2px}
 <div id="top"><span id="label"></span><span id="count"></span></div>
 <div id="main" aria-live="polite"></div>
 <div class="row" id="points"></div>
-<div class="row"><button id="back">Back</button><button id="undo">Undo points</button><button id="clear">Clear scores</button><span class="grow"></span><button id="full">Full screen</button><button id="show" class="tint">Show answer</button><button id="next" class="gold">Next</button></div>
+<div class="row" id="ctl"><button id="back">Back</button><button id="undo">Undo points</button><button id="clear">Clear scores</button><span class="grow"></span><button id="full">Full screen</button><button id="show" class="tint">Show answer</button><button id="next" class="gold">Next</button></div>
 </div>
 <script>
 const D = {"name": "Teens", "date": "10 January", "passage": "2 John & 3 John", "translation": "KJV", "teams": 2, "psalm": ["The law of the LORD is perfect, converting the soul: the testimony of the LORD is sure, making wise the simple.", "The statutes of the LORD are right, rejoicing the heart: the commandment of the LORD is pure, enlightening the eyes.", "The fear of the LORD is clean, enduring for ever: the judgments of the LORD are true and righteous altogether.", "More to be desired are they than gold, yea, than much fine gold: sweeter also than honey and the honeycomb.", "Moreover by them is thy servant warned: and in keeping of them there is great reward."], "key": "tod-2027-01-10-TEENS", "closing": "John’s two short letters say one thing clearly: truth and love must walk together. Love without truth welcomes the deceiver. Truth without love becomes proud like Diotrephes. Are you walking in the truth? This week, is there someone serving God whom you can help, or something good you can choose to follow instead of what is evil?", "r1": [{"q": "“this is love, that we walk after his commandments”", "a": "2 John 1:6"}, {"q": "“He that abideth in the doctrine of Christ, he hath both the Father and the Son”", "a": "2 John 1:9"}, {"q": "“I have no greater joy than to hear that my children walk in truth”", "a": "3 John 1:4"}, {"q": "“that we might be fellowhelpers to the truth”", "a": "3 John 1:8"}, {"q": "“He that doeth good is of God”", "a": "3 John 1:11"}], "r2": [{"q": "In 2 John, John says love is not a new commandment. How does he describe love in verse 6?", "a": "Love is walking after God’s commandments (2 John 6). Love is not only a feeling. It shows in how we obey God and treat one another, as we have heard from the beginning (verse 5)."}, {"q": "Who are the deceivers in verse 7, and what does John tell the church to do about them?", "a": "They do not confess that Jesus Christ has come in the flesh (verse 7). The church must not receive such a teacher into the house or bid him God speed, because that makes you a partaker of his evil deeds (verses 10-11)."}, {"q": "John prays that Gaius will prosper and be in health. What is the measure he uses in verse 2?", "a": "“Even as thy soul prospereth.” John wants Gaius’s outward life to match how well his soul is doing. The health of our walk with God matters most."}, {"q": "Why should believers help travelling preachers, according to verses 7 and 8?", "a": "They went out for the sake of His name and took nothing from the Gentiles (verse 7). When we receive and support them, we become fellowhelpers to the truth (verse 8). Helping God’s workers is taking part in God’s work."}, {"q": "What was wrong with Diotrephes, and what lesson does John draw from him and Demetrius?", "a": "Diotrephes loved to have the preeminence, spoke against John with malicious words and threw brethren out of the church (verses 9-10). Demetrius had a good report from all (verse 12). So follow what is good, not what is evil (verse 11)."}], "r3": [{"q": "John says loving one another is a new commandment he is writing for the first time.", "a": "Verse 5: it is “not as though I wrote a new commandment”, but the one “we had from the beginning”.", "t": false}, {"q": "Whoever does not abide in the doctrine of Christ does not have God.", "a": "2 John 9: he “hath not God”. Whoever abides in it has both the Father and the Son.", "t": true}, {"q": "Gaius was a church member John did not know well.", "a": "3 John 1 calls him “the wellbeloved Gaius, whom I love in the truth”.", "t": false}, {"q": "The brethren Gaius helped took money from the Gentiles for their journey.", "a": "Verse 7: they went forth “taking nothing of the Gentiles”.", "t": false}, {"q": "Demetrius had a good report of all men and of the truth itself.", "a": "Verse 12 says this, and John adds his own record that it is true.", "t": true}]};
@@ -127,7 +140,20 @@ addEventListener('keydown', (e) => {
   if (['ArrowRight', 'PageDown'].includes(e.key)) { e.preventDefault(); advance(); }
   if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
 });
-function fit() { const k = Math.min(innerWidth / 1280, innerHeight / 720); $('stage').style.transform = 'scale(' + k + ') translate(-50%,-50%)'; }
+function fit() {
+  // Portrait or narrow screens (phones) get the scrolling layout; laptops and projectors keep the 16:9 stage.
+  const m = innerWidth < 760 || innerWidth < innerHeight;
+  document.documentElement.classList.toggle('m', m);
+  const k = Math.min(innerWidth / 1280, innerHeight / 720);
+  $('stage').style.transform = m ? '' : 'scale(' + k + ') translate(-50%,-50%)';
+}
+let tx = null, ty = 0;
+addEventListener('touchstart', (e) => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+addEventListener('touchend', (e) => {
+  if (tx === null || e.target.closest('button')) return;
+  const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) dx < 0 ? advance() : go(-1);
+});
 addEventListener('resize', fit); fit(); draw();
 </script>
 </body>
