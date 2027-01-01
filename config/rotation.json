@@ -274,6 +274,14 @@
       "preteens": { "passage": "Mark 5", "extra": "Psalms 19:7-11" }
     },
     {
+      "date": "2027-02-21",
+      "week": "3rd",
+      "activity": "QUIZ",
+      "prepared": "content/prepared/2027-02-21",
+      "teens": { "passage": "Mark 6", "extra": "Psalms 19:7-11" },
+      "preteens": { "passage": "Mark 6", "extra": "Psalms 19:7-11" }
+    },
+    {
       "date": "2027-03-14",
       "week": "2nd",
       "activity": "GAME",
@@ -282,12 +290,12 @@
       "preteens": { "passage": "Mark 9", "extra": "Psalms 19:7-11" }
     },
     {
-      "date": "2027-02-21",
+      "date": "2027-03-21",
       "week": "3rd",
       "activity": "QUIZ",
-      "prepared": "content/prepared/2027-02-21",
-      "teens": { "passage": "Mark 6", "extra": "Psalms 19:7-11" },
-      "preteens": { "passage": "Mark 6", "extra": "Psalms 19:7-11" }
+      "prepared": "content/prepared/2027-03-21",
+      "teens": { "passage": "Mark 10", "extra": "Psalms 19:7-11" },
+      "preteens": { "passage": "Mark 10", "extra": "Psalms 19:7-11" }
     }
   ]
 }

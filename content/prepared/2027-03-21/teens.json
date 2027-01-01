@@ -1,0 +1,1126 @@
+{
+  "title": "QUIZ SUNDAY",
+  "passage": "Mark 10",
+  "translation": "KJV",
+  "extra": "Psalms 19:7-11",
+  "date": "2027-03-21",
+  "church": "RCCG Tabernacle of David (TOD)",
+  "minutes": 40,
+  "sections": [
+    {
+      "title": "What God has joined",
+      "verses": "Mark 10:1-12"
+    },
+    {
+      "title": "Jesus blesses the children",
+      "verses": "Mark 10:13-16"
+    },
+    {
+      "title": "The rich young man",
+      "verses": "Mark 10:17-31"
+    },
+    {
+      "title": "Greatness is serving",
+      "verses": "Mark 10:32-45"
+    },
+    {
+      "title": "Blind Bartimaeus",
+      "verses": "Mark 10:46-52"
+    }
+  ],
+  "cohort": "TEENS",
+  "variants": {
+    "A": [
+      {
+        "q": "Where did Jesus go at the start of Mark 10?",
+        "options": [
+          "Into the coasts of Judaea by the farther side of Jordan",
+          "Into Egypt",
+          "Into Samaria",
+          "Back to Nazareth"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:1",
+        "level": "E"
+      },
+      {
+        "q": "Why did the Pharisees ask Jesus about putting away a wife?",
+        "options": [
+          "To learn from Him",
+          "To help a friend",
+          "To write a book",
+          "Tempting him"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:2",
+        "level": "E"
+      },
+      {
+        "q": "What question did Jesus ask the Pharisees in reply?",
+        "options": [
+          "Who sent you?",
+          "Are you married?",
+          "What did Moses command you?",
+          "Why do you ask?"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:3",
+        "level": "E"
+      },
+      {
+        "q": "Why did Moses allow a bill of divorcement, according to Jesus?",
+        "options": [
+          "Because God liked it",
+          "For the hardness of your heart",
+          "Because the Romans asked",
+          "Because of the famine"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:5",
+        "level": "M"
+      },
+      {
+        "q": "What did God make from the beginning of the creation?",
+        "options": [
+          "Kings and servants",
+          "Male and female",
+          "Jews and Gentiles",
+          "Rich and poor"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:6",
+        "level": "E"
+      },
+      {
+        "q": "What does verse 9 teach about marriage?",
+        "options": [
+          "What God has joined together, man should not separate",
+          "Marriage is only a custom",
+          "People can change God's plan freely",
+          "Marriage does not matter to God"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:9",
+        "level": "H"
+      },
+      {
+        "q": "Why did people bring young children to Jesus?",
+        "options": [
+          "To be healed of leprosy",
+          "To learn carpentry",
+          "To give Him gifts",
+          "That He should touch them"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:13",
+        "level": "E"
+      },
+      {
+        "q": "How did the disciples treat those who brought the children?",
+        "options": [
+          "They welcomed them",
+          "They fed them",
+          "They rebuked them",
+          "They sang with them"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:13",
+        "level": "E"
+      },
+      {
+        "q": "How did Jesus feel when He saw the disciples stopping the children?",
+        "options": [
+          "Pleased",
+          "Tired",
+          "Much displeased",
+          "Afraid"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:14",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus say about the kingdom of God and little children?",
+        "options": [
+          "Children must wait until they are grown",
+          "Of such is the kingdom of God",
+          "The kingdom is for scribes only",
+          "Children cannot understand"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:14",
+        "level": "E"
+      },
+      {
+        "q": "What does it mean to receive the kingdom of God as a little child?",
+        "options": [
+          "To come to God with simple trust and humility",
+          "To behave childishly",
+          "To stop learning",
+          "To be young in age"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:15",
+        "level": "H"
+      },
+      {
+        "q": "How did the rich man come to Jesus?",
+        "options": [
+          "Riding a horse",
+          "Sending a servant",
+          "Slowly and proudly",
+          "Running, and kneeled to Him"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:17",
+        "level": "E"
+      },
+      {
+        "q": "What did the rich man ask Jesus?",
+        "options": [
+          "How can I get richer?",
+          "Where do you live?",
+          "Who is my neighbour?",
+          "What shall I do that I may inherit eternal life?"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:17",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about the word good?",
+        "options": [
+          "Everyone is good",
+          "Only the rich are good",
+          "There is none good but one, that is, God",
+          "Good is not important"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:18",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus feel toward the rich man as He looked at him?",
+        "options": [
+          "He was angry",
+          "He loved him",
+          "He ignored him",
+          "He laughed"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:21",
+        "level": "M"
+      },
+      {
+        "q": "What one thing did the rich man lack?",
+        "options": [
+          "Selling what he had, giving to the poor, and following Jesus",
+          "Knowing the commandments",
+          "Praying more",
+          "Going to the temple"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:21",
+        "level": "M"
+      },
+      {
+        "q": "Why did the rich man go away grieved?",
+        "options": [
+          "For he had great possessions",
+          "Because Jesus shouted at him",
+          "Because he was sick",
+          "Because his family called him"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:22",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say is easier than a rich man entering the kingdom of God?",
+        "options": [
+          "A fish flying",
+          "A stone floating",
+          "A mountain moving",
+          "A camel going through the eye of a needle"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:25",
+        "level": "E"
+      },
+      {
+        "q": "How did Jesus answer, Who then can be saved?",
+        "options": [
+          "Nobody can be saved",
+          "Only good people",
+          "With men it is impossible, but not with God: for with God all things are possible",
+          "Only the poor"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:26-27",
+        "level": "H"
+      },
+      {
+        "q": "What did Jesus promise to those who leave things for His sake and the gospel's?",
+        "options": [
+          "Nothing at all",
+          "An hundredfold now, with persecutions, and eternal life in the world to come",
+          "Only money",
+          "A quiet life with no trouble"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:29-30",
+        "level": "H"
+      },
+      {
+        "q": "Where were Jesus and the disciples going in verse 32?",
+        "options": [
+          "Down to Egypt",
+          "Up to Jerusalem",
+          "To Galilee",
+          "To the sea"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:32",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say would happen on the third day?",
+        "options": [
+          "He shall rise again",
+          "He would go home",
+          "He would become king",
+          "He would leave Israel"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:34",
+        "level": "E"
+      },
+      {
+        "q": "What did James and John ask for?",
+        "options": [
+          "To go home",
+          "To become rich",
+          "To stop following Him",
+          "To sit on His right hand and left hand in His glory"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:37",
+        "level": "E"
+      },
+      {
+        "q": "How did the ten feel about James and John's request?",
+        "options": [
+          "Happy",
+          "Confused",
+          "Much displeased",
+          "Proud"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:41",
+        "level": "M"
+      },
+      {
+        "q": "Whosoever will be great among you, shall be what, according to Jesus?",
+        "options": [
+          "Your king",
+          "Your judge",
+          "Your minister",
+          "Your master"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:43",
+        "level": "E"
+      },
+      {
+        "q": "Why did the Son of man come, according to verse 45?",
+        "options": [
+          "To be served by all",
+          "Not to be ministered unto, but to minister, and to give His life a ransom for many",
+          "To judge the Romans",
+          "To start a kingdom on earth"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:45",
+        "level": "H"
+      },
+      {
+        "q": "Where did Jesus meet blind Bartimaeus?",
+        "options": [
+          "As He went out of Jericho",
+          "In the temple",
+          "In Capernaum",
+          "On a ship"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:46",
+        "level": "E"
+      },
+      {
+        "q": "What did Bartimaeus cry out?",
+        "options": [
+          "Give me money",
+          "Who are you?",
+          "Leave me alone",
+          "Jesus, thou son of David, have mercy on me"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:47",
+        "level": "E"
+      },
+      {
+        "q": "What did Bartimaeus do when many told him to hold his peace?",
+        "options": [
+          "He went home",
+          "He stopped",
+          "He ran away",
+          "He cried the more a great deal"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:48",
+        "level": "M"
+      },
+      {
+        "q": "What did Bartimaeus do after receiving his sight?",
+        "options": [
+          "He went back to begging",
+          "He went to the temple",
+          "He followed Jesus in the way",
+          "He hid"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:52",
+        "level": "M"
+      }
+    ],
+    "B": [
+      {
+        "q": "What did the people do as Jesus taught in Judaea, as He was wont?",
+        "options": [
+          "They left Him",
+          "They resort unto Him again",
+          "They stoned Him",
+          "They slept"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:1",
+        "level": "E"
+      },
+      {
+        "q": "What did the Pharisees say Moses suffered them to write?",
+        "options": [
+          "A bill of divorcement",
+          "A new law",
+          "A letter to Caesar",
+          "A song"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:4",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say would happen when a man cleaves to his wife?",
+        "options": [
+          "They will be rich",
+          "They will have many servants",
+          "They will live in Jerusalem",
+          "They twain shall be one flesh"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:8",
+        "level": "M"
+      },
+      {
+        "q": "Who shall a man leave in order to cleave to his wife?",
+        "options": [
+          "His friends",
+          "His work",
+          "His father and mother",
+          "His town"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:7",
+        "level": "E"
+      },
+      {
+        "q": "Where did the disciples ask Jesus again about marriage?",
+        "options": [
+          "In the synagogue",
+          "On the ship",
+          "In the house",
+          "In the field"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:10",
+        "level": "M"
+      },
+      {
+        "q": "What does Jesus go back to when He answers about marriage?",
+        "options": [
+          "The Roman law",
+          "God's plan from the beginning of the creation",
+          "What the crowd wanted",
+          "Moses only"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:6",
+        "level": "H"
+      },
+      {
+        "q": "Who rebuked those that brought children to Jesus?",
+        "options": [
+          "His disciples",
+          "The Pharisees",
+          "The Romans",
+          "The children's parents"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:13",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say to His disciples about the children?",
+        "options": [
+          "Send them home",
+          "Let them wait outside",
+          "They are too young",
+          "Suffer the little children to come unto me, and forbid them not"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:14",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do with the children?",
+        "options": [
+          "Sent them to school",
+          "Told them to be quiet",
+          "Gave them money",
+          "Took them in His arms, put His hands upon them, and blessed them"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:16",
+        "level": "E"
+      },
+      {
+        "q": "Who will not enter the kingdom of God, according to verse 15?",
+        "options": [
+          "Whoever is poor",
+          "Whoever is young",
+          "Whoever will not receive it as a little child",
+          "Whoever is a fisherman"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:15",
+        "level": "M"
+      },
+      {
+        "q": "What does Jesus' welcome of the children show about Him?",
+        "options": [
+          "He prefers adults",
+          "He values children and welcomes everyone who comes in trust",
+          "He was too busy",
+          "He only loves the rich"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:14-16",
+        "level": "H"
+      },
+      {
+        "q": "What did the rich man call Jesus?",
+        "options": [
+          "Good Master",
+          "King of Israel",
+          "Rabbi of Nazareth",
+          "Son of David"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:17",
+        "level": "E"
+      },
+      {
+        "q": "Which commandment did Jesus list to the rich man?",
+        "options": [
+          "Honour thy father and mother",
+          "Build a temple",
+          "Give a tenth of your mint",
+          "Wash your hands before eating"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:19",
+        "level": "E"
+      },
+      {
+        "q": "What did the rich man say about the commandments?",
+        "options": [
+          "I have broken them all",
+          "I do not know them",
+          "They are too hard",
+          "All these have I observed from my youth"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:20",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus tell the rich man he would have if he gave to the poor?",
+        "options": [
+          "More land",
+          "A big house",
+          "Treasure in heaven",
+          "Many servants"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:21",
+        "level": "M"
+      },
+      {
+        "q": "What does the rich man's choice teach us?",
+        "options": [
+          "Riches are always evil",
+          "Anything we love more than Jesus can keep us from following Him",
+          "Poor people go to heaven automatically",
+          "Keeping rules is enough"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:21-22",
+        "level": "H"
+      },
+      {
+        "q": "How did the disciples react to Jesus' words about riches?",
+        "options": [
+          "They laughed",
+          "They were astonished",
+          "They agreed quietly",
+          "They went away"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:24",
+        "level": "E"
+      },
+      {
+        "q": "What did Peter say to Jesus in verse 28?",
+        "options": [
+          "Lo, we have left all, and have followed thee",
+          "We want to go home",
+          "We are rich",
+          "We do not understand"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:28",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about the first and the last?",
+        "options": [
+          "The first will always stay first",
+          "The last do not matter",
+          "There is no first or last",
+          "Many that are first shall be last; and the last first"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:31",
+        "level": "M"
+      },
+      {
+        "q": "How did the disciples feel as they followed Jesus to Jerusalem?",
+        "options": [
+          "Bored",
+          "Angry",
+          "Amazed and afraid",
+          "Sleepy"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:32",
+        "level": "M"
+      },
+      {
+        "q": "To whom did Jesus say the Son of man would be delivered?",
+        "options": [
+          "The fishermen",
+          "The children",
+          "The chief priests and the scribes",
+          "The Samaritans"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:33",
+        "level": "E"
+      },
+      {
+        "q": "Whose sons were James and John?",
+        "options": [
+          "Jonas",
+          "Zebedee",
+          "Alphaeus",
+          "Herod"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:35",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus ask James and John about the cup?",
+        "options": [
+          "Can ye drink of the cup that I drink of?",
+          "Is the cup full?",
+          "Where is the cup?",
+          "Who made the cup?"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:38",
+        "level": "M"
+      },
+      {
+        "q": "How do rulers over the Gentiles treat people, according to Jesus?",
+        "options": [
+          "They serve them",
+          "They ignore them",
+          "They feed them",
+          "They exercise lordship and authority over them"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:42",
+        "level": "M"
+      },
+      {
+        "q": "What does Jesus mean by whosoever will be the chiefest, shall be servant of all?",
+        "options": [
+          "Leaders should never serve",
+          "Servants should become kings",
+          "Being first is all that matters",
+          "True greatness in God's kingdom is serving others"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:44",
+        "level": "H"
+      },
+      {
+        "q": "What was Bartimaeus doing by the highway side?",
+        "options": [
+          "Selling fish",
+          "Sleeping",
+          "Begging",
+          "Reading"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:46",
+        "level": "E"
+      },
+      {
+        "q": "Whose son was Bartimaeus?",
+        "options": [
+          "Zebedee",
+          "Timaeus",
+          "Jairus",
+          "Joseph"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:46",
+        "level": "E"
+      },
+      {
+        "q": "What did the people say to Bartimaeus when Jesus called him?",
+        "options": [
+          "Be of good comfort, rise; he calleth thee",
+          "Go away",
+          "Hold thy peace",
+          "Stay there"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:49",
+        "level": "M"
+      },
+      {
+        "q": "What did Bartimaeus throw away as he came to Jesus?",
+        "options": [
+          "His garment",
+          "His stick",
+          "His money",
+          "His shoes"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:50",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say made Bartimaeus whole?",
+        "options": [
+          "His shouting",
+          "His money",
+          "His friends",
+          "His faith"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:52",
+        "level": "E"
+      }
+    ],
+    "C": [
+      {
+        "q": "Who came to Jesus to test Him about marriage?",
+        "options": [
+          "The disciples",
+          "The children",
+          "The Pharisees",
+          "Bartimaeus"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:2",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about what God hath joined together?",
+        "options": [
+          "Man may change it",
+          "Let not man put asunder",
+          "It lasts a short time",
+          "It is only for kings"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:9",
+        "level": "E"
+      },
+      {
+        "q": "How many become one flesh in marriage, according to verse 8?",
+        "options": [
+          "They twain, the two",
+          "Three",
+          "A whole family",
+          "Only one"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:8",
+        "level": "M"
+      },
+      {
+        "q": "What part of the creation story does Jesus quote?",
+        "options": [
+          "God rested on the seventh day",
+          "God made the stars",
+          "God made the animals",
+          "God made them male and female"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:6",
+        "level": "M"
+      },
+      {
+        "q": "Why did Moses write the precept about divorce?",
+        "options": [
+          "To please God",
+          "To punish women",
+          "To help the Romans",
+          "For the hardness of their heart"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:5",
+        "level": "E"
+      },
+      {
+        "q": "What does Jesus' answer to the Pharisees show about God's commands?",
+        "options": [
+          "Rules can be bent to suit us",
+          "Moses was wrong",
+          "God's original design shows His true will",
+          "Marriage is a human idea"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:5-9",
+        "level": "H"
+      },
+      {
+        "q": "What did the people want Jesus to do for the young children?",
+        "options": [
+          "Teach them to fish",
+          "Touch them",
+          "Feed them",
+          "Heal their eyes"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:13",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say we must not do to children who come to Him?",
+        "options": [
+          "Forbid them",
+          "Teach them",
+          "Bless them",
+          "Hold them"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:14",
+        "level": "E"
+      },
+      {
+        "q": "Of whom did Jesus say is the kingdom of God?",
+        "options": [
+          "Of such as little children",
+          "Of the rich",
+          "Of the scribes",
+          "Of the soldiers"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:14",
+        "level": "E"
+      },
+      {
+        "q": "What three things did Jesus do to the children in verse 16?",
+        "options": [
+          "Gave them bread, water and fish",
+          "Taught them, tested them and sent them away",
+          "Nothing",
+          "Took them up in His arms, put His hands on them, and blessed them"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:16",
+        "level": "M"
+      },
+      {
+        "q": "Why do you think the disciples tried to stop the children?",
+        "options": [
+          "They hated children",
+          "Jesus told them to",
+          "They thought Jesus was too important or busy for children",
+          "The children were sick"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:13",
+        "level": "H"
+      },
+      {
+        "q": "Where was Jesus when the man came running to Him?",
+        "options": [
+          "In the temple",
+          "Gone forth into the way",
+          "On a mountain",
+          "In a ship"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:17",
+        "level": "M"
+      },
+      {
+        "q": "Which of these commandments did Jesus NOT list in verse 19?",
+        "options": [
+          "Do not steal",
+          "Do not kill",
+          "Honour thy father and mother",
+          "Keep the sabbath day"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:19",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus tell the rich man to take up?",
+        "options": [
+          "The cross",
+          "His bed",
+          "His money",
+          "A sword"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:21",
+        "level": "E"
+      },
+      {
+        "q": "How did the rich man feel at Jesus' saying?",
+        "options": [
+          "Happy",
+          "Excited",
+          "Proud",
+          "Sad, and he went away grieved"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:22",
+        "level": "E"
+      },
+      {
+        "q": "Who did Jesus say find it hard to enter the kingdom of God in verse 24?",
+        "options": [
+          "Children",
+          "The poor",
+          "Them that trust in riches",
+          "Fishermen"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:24",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus say is possible with God?",
+        "options": [
+          "Only small things",
+          "Nothing",
+          "All things",
+          "Only good weather"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:27",
+        "level": "E"
+      },
+      {
+        "q": "What does Jesus' promise in verses 29 and 30 teach about following Him?",
+        "options": [
+          "Following Jesus has no cost",
+          "What we give up for Jesus, God repays far more, though there may be persecutions",
+          "Followers get rich quickly",
+          "Only the twelve are rewarded"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:29-30",
+        "level": "H"
+      },
+      {
+        "q": "Who went before the disciples on the way up to Jerusalem?",
+        "options": [
+          "Jesus",
+          "Peter",
+          "The Pharisees",
+          "John the Baptist"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:32",
+        "level": "E"
+      },
+      {
+        "q": "To whom would the chief priests deliver the Son of man?",
+        "options": [
+          "The disciples",
+          "The children",
+          "The crowd of Galilee",
+          "The Gentiles"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:33",
+        "level": "M"
+      },
+      {
+        "q": "What did James and John say when Jesus asked if they could drink His cup?",
+        "options": [
+          "We cannot",
+          "Maybe",
+          "We will ask Peter",
+          "We can"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:39",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus say about sitting on His right and left hand?",
+        "options": [
+          "You will sit there",
+          "Peter will sit there",
+          "It is not mine to give, but it shall be given to them for whom it is prepared",
+          "No one will sit there"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:40",
+        "level": "M"
+      },
+      {
+        "q": "Who did Jesus call to Himself after the ten were displeased?",
+        "options": [
+          "All of them, the twelve",
+          "Only Peter",
+          "The crowd",
+          "The Pharisees"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:42",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus give His life as, according to verse 45?",
+        "options": [
+          "A ransom for many",
+          "A lesson only",
+          "A sign for Rome",
+          "A gift to the priests"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:45",
+        "level": "E"
+      },
+      {
+        "q": "How is Jesus' way of greatness different from the rulers of the Gentiles?",
+        "options": [
+          "They rule over people, but Jesus' followers serve others",
+          "There is no difference",
+          "Jesus wants us to rule harder",
+          "Rulers serve more than anyone"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:42-44",
+        "level": "H"
+      },
+      {
+        "q": "Which city were they leaving when they met Bartimaeus?",
+        "options": [
+          "Jerusalem",
+          "Capernaum",
+          "Bethany",
+          "Jericho"
+        ],
+        "answer": 3,
+        "ref": "Mark 10:46",
+        "level": "E"
+      },
+      {
+        "q": "What did Jesus do when He heard Bartimaeus crying?",
+        "options": [
+          "He walked faster",
+          "He told him to be quiet",
+          "He stood still, and commanded him to be called",
+          "He sent money"
+        ],
+        "answer": 2,
+        "ref": "Mark 10:49",
+        "level": "M"
+      },
+      {
+        "q": "What did Jesus ask Bartimaeus?",
+        "options": [
+          "Who is your father?",
+          "What wilt thou that I should do unto thee?",
+          "Why are you shouting?",
+          "Where do you live?"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:51",
+        "level": "E"
+      },
+      {
+        "q": "What did Bartimaeus ask for?",
+        "options": [
+          "Money",
+          "That I might receive my sight",
+          "Food",
+          "A new coat"
+        ],
+        "answer": 1,
+        "ref": "Mark 10:51",
+        "level": "E"
+      },
+      {
+        "q": "How soon did Bartimaeus receive his sight?",
+        "options": [
+          "Immediately",
+          "After a week",
+          "The next day",
+          "After washing"
+        ],
+        "answer": 0,
+        "ref": "Mark 10:52",
+        "level": "E"
+      }
+    ]
+  },
+  "debrief": [
+    "Jesus welcomed the children and said the kingdom belongs to such as them. What does it look like to trust God like a child?",
+    "The rich man went away sad because of his possessions. What could hold you back from following Jesus fully?",
+    "Jesus came not to be served but to serve. Where can you serve at home, school or church this week?"
+  ],
+  "closing": "Jesus held the children in His arms, loved the rich man who walked away, and taught that the greatest are servants of all. He came to give His life a ransom for many. Bartimaeus cried out, received his sight and followed Jesus in the way. Will you let nothing hold you back, and follow Him the same way?"
+}

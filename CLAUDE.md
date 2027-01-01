@@ -234,7 +234,7 @@ When `char_project` is set, character refs not found locally are resolved from t
 
 Use the `tod-generate` skill (`/tod-generate`) for weekly content. Content lives under `content/teens/` and `content/preteens/`. Rotation schedule is in `rotation.json`.
 
-**Prepared games:** a rotation entry with a `prepared` folder holds approved content (`teens.json`, `preteens.json`). The Friday run delivers it with `deliver_prepared.py` as interactive HTML files to Telegram, and generates nothing. Remove the field to return that Sunday to normal generation.
+**Prepared games:** a rotation entry with a `prepared` folder holds approved content (`teens.json`, `preteens.json`). The Friday run delivers it with `deliver_prepared.py` as interactive HTML files to Telegram, and generates nothing. A GAME entry becomes one game per cohort; a QUIZ entry becomes a phone quiz (the seat number picks variant A, B or C) plus a leader pack with answer keys and printable sheets. Remove the field to return that Sunday to normal generation.
 
 ---
 
